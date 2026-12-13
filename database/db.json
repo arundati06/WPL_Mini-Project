@@ -1113,10 +1113,10 @@
     },
     {
       "id": 60,
-      "name": "German Research Foundation",
-      "type": "Foundation",
-      "country": null,
-      "website": "https://www.wikidata.org"
+      "name": "Literarisches Colloquium Berlin",
+      "type": "Other",
+      "country": "Poland",
+      "website": "https://lcb.de"
     },
     {
       "id": 61,
@@ -1127,1003 +1127,1003 @@
     },
     {
       "id": 62,
-      "name": "Government of Saudi Arabia",
-      "type": "Government",
-      "country": "Saudi Arabia",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 63,
-      "name": "Christopher Stott",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://www.kalpanachawlascholars.org"
-    },
-    {
-      "id": 64,
-      "name": "Phi Beta Kappa Society",
-      "type": "Foundation",
-      "country": null,
-      "website": "https://www.pbknca.org"
-    },
-    {
-      "id": 65,
-      "name": "Institute of International Education",
-      "type": "University",
-      "country": null,
-      "website": "https://www.gilmanscholarship.org"
-    },
-    {
-      "id": 66,
-      "name": "Estonian National Museum",
-      "type": "Other",
-      "country": "Estonia",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 67,
-      "name": "Daiwa Anglo-Japanese Foundation",
-      "type": "Foundation",
-      "country": "United Kingdom",
-      "website": "http://dajf.org.uk"
-    },
-    {
-      "id": 68,
-      "name": "Winston Churchill Memorial Trusts",
-      "type": "Foundation",
-      "country": "Australia",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 69,
-      "name": "Hubert Harry Harshman",
-      "type": "Other",
-      "country": "Canada",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 70,
-      "name": "Saudi Aramco",
-      "type": "Other",
-      "country": "Saudi Arabia",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 71,
-      "name": "Marie Skłodowska-Curie Actions",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 72,
-      "name": "National Center for Scientific Research",
-      "type": "Other",
-      "country": "France",
-      "website": "https://insb.cnrs.fr"
-    },
-    {
-      "id": 73,
-      "name": "State Scholarships Foundation",
-      "type": "Foundation",
-      "country": "Greece",
-      "website": "https://www.iky.gr"
-    },
-    {
-      "id": 74,
-      "name": "Rothschild family",
-      "type": "Other",
-      "country": "Israel",
-      "website": "https://rothschildcp.com"
-    },
-    {
-      "id": 75,
-      "name": "Ministry of Research and Technology",
-      "type": "Government",
-      "country": null,
-      "website": "http://budi.ristekdikti.go.id"
-    },
-    {
-      "id": 76,
-      "name": "Ben Sabic Foundation",
-      "type": "Foundation",
-      "country": "Canada",
-      "website": "https://bensabic.foundation"
-    },
-    {
-      "id": 77,
-      "name": "Ministry of Education and Higher Education",
-      "type": "Government",
-      "country": "Canada",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 78,
-      "name": "La Caixa",
-      "type": "Other",
-      "country": "Spain",
-      "website": "https://fundacionlacaixa.org"
-    },
-    {
-      "id": 79,
-      "name": "Rafael del Pino Foundation",
-      "type": "Foundation",
-      "country": "Spain",
-      "website": "https://frdelpino.es"
-    },
-    {
-      "id": 80,
-      "name": "FERO Foundation",
-      "type": "Foundation",
-      "country": null,
-      "website": "https://fero.org"
-    },
-    {
-      "id": 81,
-      "name": "American Academy of Arts and Letters",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://artsandletters.org"
-    },
-    {
-      "id": 82,
-      "name": "American Film Institute",
-      "type": "University",
-      "country": null,
-      "website": "https://www.afi.com"
-    },
-    {
-      "id": 83,
-      "name": "Literarisches Colloquium Berlin",
-      "type": "Other",
-      "country": "Poland",
-      "website": "https://lcb.de"
-    },
-    {
-      "id": 84,
-      "name": "Thomas J. Watson Foundation",
-      "type": "Foundation",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 85,
-      "name": "Git Scheynius",
-      "type": "Other",
-      "country": "Sweden",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 86,
-      "name": "Royal Swedish Academy of Music",
-      "type": "Other",
-      "country": "Sweden",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 87,
-      "name": "Fuji Television",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 88,
-      "name": "Harry S. Truman Scholarship Foundation",
-      "type": "Foundation",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 89,
-      "name": "German Broadcasting Archive",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 90,
-      "name": "Yenching Academy of Peking University",
-      "type": "University",
-      "country": "China",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 91,
-      "name": "Royal Prussian Academy of Sciences",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 92,
-      "name": "Yuri Lotman Foundation",
-      "type": "Foundation",
-      "country": "Estonia",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 93,
-      "name": "Shueisha",
-      "type": "Other",
-      "country": null,
-      "website": "http://slamdunk-sc.shueisha.co.jp"
-    },
-    {
-      "id": 94,
-      "name": "Tromsø Municipality",
-      "type": "Other",
-      "country": "Norway",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 95,
-      "name": "United States Department of State",
-      "type": "Government",
-      "country": null,
-      "website": "https://www.humphreyfellowship.org"
-    },
-    {
-      "id": 96,
-      "name": "Cultural Endowment of Estonia",
-      "type": "Foundation",
-      "country": "Estonia",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 97,
-      "name": "Stifterverband für die Deutsche Wissenschaft",
-      "type": "Other",
-      "country": null,
-      "website": "http://www.fellowsfreieswissen.de"
-    },
-    {
-      "id": 98,
-      "name": "Diputación Provincial de Pontevedra",
-      "type": "Other",
-      "country": "Spain",
-      "website": "https://www.depo.gal"
-    },
-    {
-      "id": 99,
-      "name": "Royal Society of Medicine",
-      "type": "Foundation",
-      "country": "United Kingdom",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 100,
-      "name": "Coca-Cola Scholars Foundation",
-      "type": "Foundation",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 101,
-      "name": "Horror Writers Association",
-      "type": "Other",
-      "country": null,
-      "website": "https://horrorscholarships.com"
-    },
-    {
-      "id": 102,
-      "name": "Deutsches Stiftungszentrum",
-      "type": "Other",
-      "country": "Germany",
-      "website": "https://www.historischeskolleg.de"
-    },
-    {
-      "id": 103,
-      "name": "Wolf Foundation",
-      "type": "Foundation",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 104,
-      "name": "Maxwell School of Citizenship and Public Affairs",
-      "type": "University",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 105,
-      "name": "Fundación Pedro Barrié",
-      "type": "Foundation",
-      "country": "Spain",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 106,
-      "name": "New York State Black, Puerto Rican, Hispanic and Asian Legislative Caucus",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.cuny.edu"
-    },
-    {
-      "id": 107,
-      "name": "Australians in Film",
-      "type": "Other",
-      "country": "Australia",
-      "website": "https://australiansinfilm.org"
-    },
-    {
-      "id": 108,
-      "name": "National Aeronautics and Space Administration",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://npp.orau.org"
-    },
-    {
-      "id": 109,
-      "name": "European Union",
-      "type": "Other",
-      "country": null,
-      "website": "https://marie-sklodowska-curie-actions.ec.europa.eu"
-    },
-    {
-      "id": 110,
-      "name": "National Council on US-Arab Relations",
-      "type": "Government",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 111,
-      "name": "Bard College",
-      "type": "University",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 112,
-      "name": "Fondation Lambert Darchis",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 113,
-      "name": "New Zealand Plant Protection Society",
-      "type": "Foundation",
-      "country": "New Zealand",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 114,
-      "name": "State Library of New South Wales",
-      "type": "Other",
-      "country": "Australia",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 115,
-      "name": "Queen's University",
-      "type": "University",
-      "country": "Canada",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 116,
-      "name": "Fine Arts Center of Greenville County",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 117,
-      "name": "http://www.wikidata.org/.well-known/genid/0e58db5a46aee45a7e715001032c2496",
-      "type": "Other",
-      "country": "France",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 118,
-      "name": "Rabén & Sjögren",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 119,
-      "name": "Nirdosh Jagota",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://nirdoshjagotascholarship.com"
-    },
-    {
-      "id": 120,
-      "name": "Cassandra Toroian",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 121,
-      "name": "Curtis Edmark",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 122,
-      "name": "Jinhee Wilde",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 123,
-      "name": "Marc Kalter",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 124,
-      "name": "Yitz Stern",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 125,
-      "name": "Ministry of Science of Spain",
-      "type": "Government",
-      "country": "Spain",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 126,
-      "name": "Moshe Zeldman",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 127,
-      "name": "Government of New Zealand",
-      "type": "Government",
-      "country": "New Zealand",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 128,
-      "name": "Ministry of Science, Innovation and Universities",
-      "type": "Government",
-      "country": "Spain",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 129,
-      "name": "Alexander von Humboldt Foundation",
-      "type": "Foundation",
-      "country": "Germany",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 130,
-      "name": "Royal Society of London",
-      "type": "Foundation",
-      "country": "United Kingdom",
-      "website": "https://royalsociety.org"
-    },
-    {
-      "id": 131,
-      "name": "National Endowment for the Arts",
-      "type": "Foundation",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 132,
-      "name": "The Pew Charitable Trusts",
-      "type": "Foundation",
-      "country": null,
-      "website": "http://www.pewtrusts.org"
-    },
-    {
-      "id": 133,
-      "name": "Faculty of Public Health",
-      "type": "Other",
-      "country": "United Kingdom",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 134,
-      "name": "Institute of Biology",
-      "type": "University",
-      "country": "United Kingdom",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 135,
-      "name": "Wellcome Trust",
-      "type": "Foundation",
-      "country": "United Kingdom",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 136,
-      "name": "Jane Coffin Childs Memorial Fund for Medical Research",
-      "type": "Foundation",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 137,
-      "name": "3M",
-      "type": "Other",
-      "country": "Canada",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 138,
-      "name": "Creative Commons",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 139,
-      "name": "Canada Council for the Arts",
-      "type": "Government",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 140,
-      "name": "Royal Society Te Apārangi",
-      "type": "Foundation",
-      "country": "New Zealand",
-      "website": "https://royalsociety.org.nz"
-    },
-    {
-      "id": 141,
-      "name": "United States Agency for International Development",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://sites.nationalacademies.org"
-    },
-    {
-      "id": 142,
-      "name": "Alfred P. Sloan Foundation",
-      "type": "Foundation",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 143,
-      "name": "Ashoka",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.ashoka.org"
-    },
-    {
-      "id": 144,
-      "name": "Biotechnology and Biological Sciences Research Council",
-      "type": "Government",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 145,
-      "name": "Engineering and Physical Sciences Research Council",
-      "type": "Government",
-      "country": "United Kingdom",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 146,
-      "name": "Natural Environment Research Council",
-      "type": "Government",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 147,
-      "name": "Economic and Social Research Council",
-      "type": "Government",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 148,
-      "name": "Young African Leaders Initiative",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://yali.state.gov"
-    },
-    {
-      "id": 149,
-      "name": "The Safina Center",
-      "type": "Other",
-      "country": "United States",
-      "website": "http://safinacenter.org"
-    },
-    {
-      "id": 150,
-      "name": "Juilliard School",
-      "type": "University",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 151,
-      "name": "Kundiman",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 152,
-      "name": "Cave Canem Foundation",
-      "type": "Foundation",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 153,
-      "name": "Schmidt Futures",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 154,
-      "name": "Australian Research Council",
-      "type": "Government",
-      "country": "Australia",
-      "website": "https://www.arc.gov.au"
-    },
-    {
-      "id": 155,
-      "name": "CantoMundo",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 156,
-      "name": "Yale School of the Environment",
-      "type": "University",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 157,
-      "name": "American College of Rheumatology",
-      "type": "University",
-      "country": null,
-      "website": "https://www.rheumatology.org"
-    },
-    {
-      "id": 158,
-      "name": "Harvard Graduate School of Design",
-      "type": "University",
-      "country": "United States",
-      "website": "https://loebfellowship.gsd.harvard.edu"
-    },
-    {
-      "id": 159,
-      "name": "Azrieli Foundation",
-      "type": "Foundation",
-      "country": "Israel",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 160,
-      "name": "Academy of American Poets",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 161,
-      "name": "Fields Institute",
-      "type": "University",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 162,
-      "name": "African Academy of Sciences",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.aasciences.africa"
-    },
-    {
-      "id": 163,
-      "name": "Queensland Government",
-      "type": "Government",
-      "country": "Australia",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 164,
-      "name": "Radcliffe Institute for Advanced Study",
-      "type": "University",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 165,
-      "name": "Sangeet Natak Akademi",
-      "type": "Other",
-      "country": null,
-      "website": "https://sangeetnatak.gov.in"
-    },
-    {
-      "id": 166,
-      "name": "Graz",
-      "type": "Other",
-      "country": "Austria",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 167,
-      "name": "John Simon Guggenheim Memorial Foundation",
-      "type": "Foundation",
-      "country": "United States",
-      "website": "https://www.gf.org"
-    },
-    {
-      "id": 168,
-      "name": "Lyndon B. Johnson",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 169,
-      "name": "Intel",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 170,
-      "name": "Det Norske Samlaget",
-      "type": "Other",
-      "country": "Norway",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 171,
-      "name": "Harvard University",
-      "type": "University",
-      "country": "United States",
-      "website": "https://nieman.harvard.edu"
-    },
-    {
-      "id": 172,
-      "name": "Alicia Patterson Foundation",
-      "type": "Foundation",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 173,
-      "name": "American Academy in Berlin",
-      "type": "Other",
-      "country": "Germany",
-      "website": "https://www.americanacademy.de"
-    },
-    {
-      "id": 174,
-      "name": "University of Otago",
-      "type": "University",
-      "country": "New Zealand",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 175,
-      "name": "Commonwealth Fund",
-      "type": "Foundation",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 176,
-      "name": "Knight Foundation",
-      "type": "Foundation",
-      "country": "United States",
-      "website": "http://jsk.stanford.edu"
-    },
-    {
-      "id": 177,
-      "name": "Advance HE",
-      "type": "Other",
-      "country": "United Kingdom",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 178,
-      "name": "Pew Center for Arts & Heritage",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 179,
-      "name": "Helene Bresslau",
-      "type": "Other",
-      "country": "United States",
-      "website": "http://www.schweitzerfellowship.org"
-    },
-    {
-      "id": 180,
-      "name": "Peter Thiel",
-      "type": "Other",
-      "country": "United States",
-      "website": "http://www.thielfellowship.org"
-    },
-    {
-      "id": 181,
-      "name": "Southern Institute of Technology",
-      "type": "University",
-      "country": "New Zealand",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 182,
-      "name": "United States Poet Laureate",
-      "type": "Other",
-      "country": null,
-      "website": "http://www.loc.gov"
-    },
-    {
-      "id": 183,
-      "name": "European Centre for Disease Prevention and Control",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 184,
-      "name": "Berkeley Center for New Media",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 185,
-      "name": "Bloomberg L.P.",
-      "type": "Other",
-      "country": null,
-      "website": "https://www.outreachy.org"
-    },
-    {
-      "id": 186,
-      "name": "Ministry of Education, Culture, Sports, Science and Technology",
-      "type": "Government",
-      "country": null,
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 187,
-      "name": "Dening Wu-Lohez",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 188,
-      "name": "Planning and Budgeting Committee",
-      "type": "Other",
-      "country": "Israel",
-      "website": "https://che.org.il"
-    },
-    {
-      "id": 189,
-      "name": "Mandela Rhodes Foundation",
-      "type": "Foundation",
-      "country": "United Kingdom",
-      "website": "http://www.mandelarhodes.org"
-    },
-    {
-      "id": 190,
-      "name": "National Merit Scholarship Corporation",
-      "type": "Private",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 191,
-      "name": "Office of Postsecondary Education",
-      "type": "Other",
-      "country": "United States",
-      "website": "https://www.wikidata.org"
-    },
-    {
-      "id": 192,
       "name": "Hungarian Academy of Sciences",
       "type": "Other",
       "country": "Hungary",
       "website": "http://mta.hu"
     },
     {
-      "id": 193,
+      "id": 63,
       "name": "National Organization for Human Services",
       "type": "Other",
       "country": "United States",
       "website": "http://www.nationalhumanservices.org"
     },
     {
-      "id": 194,
-      "name": "Accademia Atestina di Belle Arti",
-      "type": "Other",
-      "country": "Italy",
+      "id": 64,
+      "name": "Government of Saudi Arabia",
+      "type": "Government",
+      "country": "Saudi Arabia",
       "website": "https://www.wikidata.org"
     },
     {
-      "id": 195,
+      "id": 65,
+      "name": "German Research Foundation",
+      "type": "Foundation",
+      "country": null,
+      "website": "https://www.dfg.de"
+    },
+    {
+      "id": 66,
+      "name": "Christopher Stott",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://www.kalpanachawlascholars.org"
+    },
+    {
+      "id": 67,
+      "name": "Phi Beta Kappa Society",
+      "type": "Foundation",
+      "country": null,
+      "website": "https://www.pbknca.org"
+    },
+    {
+      "id": 68,
+      "name": "Institute of International Education",
+      "type": "University",
+      "country": null,
+      "website": "https://www.gilmanscholarship.org"
+    },
+    {
+      "id": 69,
+      "name": "Estonian National Museum",
+      "type": "Other",
+      "country": "Estonia",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 70,
+      "name": "Daiwa Anglo-Japanese Foundation",
+      "type": "Foundation",
+      "country": "United Kingdom",
+      "website": "http://dajf.org.uk"
+    },
+    {
+      "id": 71,
+      "name": "Winston Churchill Memorial Trusts",
+      "type": "Foundation",
+      "country": "Australia",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 72,
+      "name": "Hubert Harry Harshman",
+      "type": "Other",
+      "country": "Canada",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 73,
+      "name": "Saudi Aramco",
+      "type": "Other",
+      "country": "Saudi Arabia",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 74,
+      "name": "Marie Skłodowska-Curie Actions",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 75,
+      "name": "National Center for Scientific Research",
+      "type": "Other",
+      "country": "France",
+      "website": "https://insb.cnrs.fr"
+    },
+    {
+      "id": 76,
+      "name": "State Scholarships Foundation",
+      "type": "Foundation",
+      "country": "Greece",
+      "website": "https://www.iky.gr"
+    },
+    {
+      "id": 77,
+      "name": "Rothschild family",
+      "type": "Other",
+      "country": "Israel",
+      "website": "https://rothschildcp.com"
+    },
+    {
+      "id": 78,
+      "name": "Ministry of Research and Technology",
+      "type": "Government",
+      "country": null,
+      "website": "http://budi.ristekdikti.go.id"
+    },
+    {
+      "id": 79,
+      "name": "Ben Sabic Foundation",
+      "type": "Foundation",
+      "country": "Canada",
+      "website": "https://bensabic.foundation"
+    },
+    {
+      "id": 80,
+      "name": "Ministry of Education and Higher Education",
+      "type": "Government",
+      "country": "Canada",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 81,
+      "name": "La Caixa",
+      "type": "Other",
+      "country": "Spain",
+      "website": "https://fundacionlacaixa.org"
+    },
+    {
+      "id": 82,
+      "name": "Rafael del Pino Foundation",
+      "type": "Foundation",
+      "country": "Spain",
+      "website": "https://frdelpino.es"
+    },
+    {
+      "id": 83,
+      "name": "FERO Foundation",
+      "type": "Foundation",
+      "country": null,
+      "website": "https://fero.org"
+    },
+    {
+      "id": 84,
+      "name": "American Academy of Arts and Letters",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://artsandletters.org"
+    },
+    {
+      "id": 85,
+      "name": "American Film Institute",
+      "type": "University",
+      "country": null,
+      "website": "https://www.afi.com"
+    },
+    {
+      "id": 86,
+      "name": "Thomas J. Watson Foundation",
+      "type": "Foundation",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 87,
+      "name": "Git Scheynius",
+      "type": "Other",
+      "country": "Sweden",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 88,
+      "name": "Royal Swedish Academy of Music",
+      "type": "Other",
+      "country": "Sweden",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 89,
+      "name": "Fuji Television",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 90,
+      "name": "Harry S. Truman Scholarship Foundation",
+      "type": "Foundation",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 91,
+      "name": "German Broadcasting Archive",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 92,
+      "name": "Yenching Academy of Peking University",
+      "type": "University",
+      "country": "China",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 93,
+      "name": "Royal Prussian Academy of Sciences",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 94,
+      "name": "Yuri Lotman Foundation",
+      "type": "Foundation",
+      "country": "Estonia",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 95,
+      "name": "Shueisha",
+      "type": "Other",
+      "country": null,
+      "website": "http://slamdunk-sc.shueisha.co.jp"
+    },
+    {
+      "id": 96,
+      "name": "Tromsø Municipality",
+      "type": "Other",
+      "country": "Norway",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 97,
+      "name": "United States Department of State",
+      "type": "Government",
+      "country": null,
+      "website": "https://www.humphreyfellowship.org"
+    },
+    {
+      "id": 98,
+      "name": "Cultural Endowment of Estonia",
+      "type": "Foundation",
+      "country": "Estonia",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 99,
+      "name": "Stifterverband für die Deutsche Wissenschaft",
+      "type": "Other",
+      "country": null,
+      "website": "http://www.fellowsfreieswissen.de"
+    },
+    {
+      "id": 100,
+      "name": "Diputación Provincial de Pontevedra",
+      "type": "Other",
+      "country": "Spain",
+      "website": "https://www.depo.gal"
+    },
+    {
+      "id": 101,
+      "name": "Coca-Cola Scholars Foundation",
+      "type": "Foundation",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 102,
+      "name": "Horror Writers Association",
+      "type": "Other",
+      "country": null,
+      "website": "https://horrorscholarships.com"
+    },
+    {
+      "id": 103,
+      "name": "Deutsches Stiftungszentrum",
+      "type": "Other",
+      "country": "Germany",
+      "website": "https://www.historischeskolleg.de"
+    },
+    {
+      "id": 104,
+      "name": "Wolf Foundation",
+      "type": "Foundation",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 105,
+      "name": "Maxwell School of Citizenship and Public Affairs",
+      "type": "University",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 106,
+      "name": "Fundación Pedro Barrié",
+      "type": "Foundation",
+      "country": "Spain",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 107,
+      "name": "New York State Black, Puerto Rican, Hispanic and Asian Legislative Caucus",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.cuny.edu"
+    },
+    {
+      "id": 108,
+      "name": "Australians in Film",
+      "type": "Other",
+      "country": "Australia",
+      "website": "https://australiansinfilm.org"
+    },
+    {
+      "id": 109,
+      "name": "National Aeronautics and Space Administration",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://npp.orau.org"
+    },
+    {
+      "id": 110,
+      "name": "European Union",
+      "type": "Other",
+      "country": null,
+      "website": "https://marie-sklodowska-curie-actions.ec.europa.eu"
+    },
+    {
+      "id": 111,
+      "name": "National Council on US-Arab Relations",
+      "type": "Government",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 112,
+      "name": "Bard College",
+      "type": "University",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 113,
+      "name": "Fondation Lambert Darchis",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 114,
+      "name": "New Zealand Plant Protection Society",
+      "type": "Foundation",
+      "country": "New Zealand",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 115,
+      "name": "State Library of New South Wales",
+      "type": "Other",
+      "country": "Australia",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 116,
+      "name": "Queen's University",
+      "type": "University",
+      "country": "Canada",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 117,
+      "name": "Fine Arts Center of Greenville County",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 118,
+      "name": "http://www.wikidata.org/.well-known/genid/0e58db5a46aee45a7e715001032c2496",
+      "type": "Other",
+      "country": "France",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 119,
+      "name": "Rabén & Sjögren",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 120,
+      "name": "Nirdosh Jagota",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://nirdoshjagotascholarship.com"
+    },
+    {
+      "id": 121,
+      "name": "Cassandra Toroian",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 122,
+      "name": "Curtis Edmark",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 123,
+      "name": "Jinhee Wilde",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 124,
+      "name": "Marc Kalter",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 125,
+      "name": "Yitz Stern",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 126,
+      "name": "Royal Society of Medicine",
+      "type": "Foundation",
+      "country": "United Kingdom",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 127,
+      "name": "Ministry of Science of Spain",
+      "type": "Government",
+      "country": "Spain",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 128,
+      "name": "Moshe Zeldman",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 129,
+      "name": "Government of New Zealand",
+      "type": "Government",
+      "country": "New Zealand",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 130,
+      "name": "Ministry of Science, Innovation and Universities",
+      "type": "Government",
+      "country": "Spain",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 131,
+      "name": "Alexander von Humboldt Foundation",
+      "type": "Foundation",
+      "country": "Germany",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 132,
+      "name": "Royal Society of London",
+      "type": "Foundation",
+      "country": "United Kingdom",
+      "website": "https://royalsociety.org"
+    },
+    {
+      "id": 133,
+      "name": "National Endowment for the Arts",
+      "type": "Foundation",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 134,
+      "name": "The Pew Charitable Trusts",
+      "type": "Foundation",
+      "country": null,
+      "website": "http://www.pewtrusts.org"
+    },
+    {
+      "id": 135,
+      "name": "Faculty of Public Health",
+      "type": "Other",
+      "country": "United Kingdom",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 136,
+      "name": "Institute of Biology",
+      "type": "University",
+      "country": "United Kingdom",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 137,
+      "name": "Wellcome Trust",
+      "type": "Foundation",
+      "country": "United Kingdom",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 138,
+      "name": "Jane Coffin Childs Memorial Fund for Medical Research",
+      "type": "Foundation",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 139,
+      "name": "3M",
+      "type": "Other",
+      "country": "Canada",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 140,
+      "name": "Creative Commons",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 141,
+      "name": "Canada Council for the Arts",
+      "type": "Government",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 142,
+      "name": "Royal Society Te Apārangi",
+      "type": "Foundation",
+      "country": "New Zealand",
+      "website": "https://royalsociety.org.nz"
+    },
+    {
+      "id": 143,
+      "name": "United States Agency for International Development",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://sites.nationalacademies.org"
+    },
+    {
+      "id": 144,
+      "name": "Alfred P. Sloan Foundation",
+      "type": "Foundation",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 145,
+      "name": "Ashoka",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.ashoka.org"
+    },
+    {
+      "id": 146,
+      "name": "Biotechnology and Biological Sciences Research Council",
+      "type": "Government",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 147,
+      "name": "Engineering and Physical Sciences Research Council",
+      "type": "Government",
+      "country": "United Kingdom",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 148,
+      "name": "Natural Environment Research Council",
+      "type": "Government",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 149,
+      "name": "Economic and Social Research Council",
+      "type": "Government",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 150,
+      "name": "Young African Leaders Initiative",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://yali.state.gov"
+    },
+    {
+      "id": 151,
+      "name": "The Safina Center",
+      "type": "Other",
+      "country": "United States",
+      "website": "http://safinacenter.org"
+    },
+    {
+      "id": 152,
+      "name": "Juilliard School",
+      "type": "University",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 153,
+      "name": "Kundiman",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 154,
+      "name": "Cave Canem Foundation",
+      "type": "Foundation",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 155,
+      "name": "Schmidt Futures",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 156,
+      "name": "Australian Research Council",
+      "type": "Government",
+      "country": "Australia",
+      "website": "https://www.arc.gov.au"
+    },
+    {
+      "id": 157,
+      "name": "CantoMundo",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 158,
+      "name": "Yale School of the Environment",
+      "type": "University",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 159,
+      "name": "American College of Rheumatology",
+      "type": "University",
+      "country": null,
+      "website": "https://www.rheumatology.org"
+    },
+    {
+      "id": 160,
+      "name": "Harvard Graduate School of Design",
+      "type": "University",
+      "country": "United States",
+      "website": "https://loebfellowship.gsd.harvard.edu"
+    },
+    {
+      "id": 161,
+      "name": "Azrieli Foundation",
+      "type": "Foundation",
+      "country": "Israel",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 162,
+      "name": "Academy of American Poets",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 163,
+      "name": "Fields Institute",
+      "type": "University",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 164,
+      "name": "African Academy of Sciences",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.aasciences.africa"
+    },
+    {
+      "id": 165,
+      "name": "Queensland Government",
+      "type": "Government",
+      "country": "Australia",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 166,
+      "name": "Radcliffe Institute for Advanced Study",
+      "type": "University",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 167,
+      "name": "Sangeet Natak Akademi",
+      "type": "Other",
+      "country": null,
+      "website": "https://sangeetnatak.gov.in"
+    },
+    {
+      "id": 168,
+      "name": "Graz",
+      "type": "Other",
+      "country": "Austria",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 169,
+      "name": "John Simon Guggenheim Memorial Foundation",
+      "type": "Foundation",
+      "country": "United States",
+      "website": "https://www.gf.org"
+    },
+    {
+      "id": 170,
+      "name": "Lyndon B. Johnson",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 171,
+      "name": "Intel",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 172,
+      "name": "Det Norske Samlaget",
+      "type": "Other",
+      "country": "Norway",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 173,
+      "name": "Harvard University",
+      "type": "University",
+      "country": "United States",
+      "website": "https://nieman.harvard.edu"
+    },
+    {
+      "id": 174,
+      "name": "Alicia Patterson Foundation",
+      "type": "Foundation",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 175,
+      "name": "American Academy in Berlin",
+      "type": "Other",
+      "country": "Germany",
+      "website": "https://www.americanacademy.de"
+    },
+    {
+      "id": 176,
+      "name": "University of Otago",
+      "type": "University",
+      "country": "New Zealand",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 177,
+      "name": "Commonwealth Fund",
+      "type": "Foundation",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 178,
+      "name": "Knight Foundation",
+      "type": "Foundation",
+      "country": "United States",
+      "website": "http://jsk.stanford.edu"
+    },
+    {
+      "id": 179,
+      "name": "Advance HE",
+      "type": "Other",
+      "country": "United Kingdom",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 180,
+      "name": "Pew Center for Arts & Heritage",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 181,
+      "name": "Helene Bresslau",
+      "type": "Other",
+      "country": "United States",
+      "website": "http://www.schweitzerfellowship.org"
+    },
+    {
+      "id": 182,
+      "name": "Peter Thiel",
+      "type": "Other",
+      "country": "United States",
+      "website": "http://www.thielfellowship.org"
+    },
+    {
+      "id": 183,
+      "name": "Southern Institute of Technology",
+      "type": "University",
+      "country": "New Zealand",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 184,
+      "name": "United States Poet Laureate",
+      "type": "Other",
+      "country": null,
+      "website": "http://www.loc.gov"
+    },
+    {
+      "id": 185,
+      "name": "European Centre for Disease Prevention and Control",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 186,
+      "name": "Berkeley Center for New Media",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 187,
+      "name": "Bloomberg L.P.",
+      "type": "Other",
+      "country": null,
+      "website": "https://www.outreachy.org"
+    },
+    {
+      "id": 188,
+      "name": "Ministry of Education, Culture, Sports, Science and Technology",
+      "type": "Government",
+      "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 189,
+      "name": "Dening Wu-Lohez",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 190,
+      "name": "Planning and Budgeting Committee",
+      "type": "Other",
+      "country": "Israel",
+      "website": "https://che.org.il"
+    },
+    {
+      "id": 191,
+      "name": "Mandela Rhodes Foundation",
+      "type": "Foundation",
+      "country": "United Kingdom",
+      "website": "http://www.mandelarhodes.org"
+    },
+    {
+      "id": 192,
+      "name": "National Merit Scholarship Corporation",
+      "type": "Private",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 193,
+      "name": "Office of Postsecondary Education",
+      "type": "Other",
+      "country": "United States",
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 194,
       "name": "Northeastern University",
       "type": "University",
       "country": null,
       "website": "https://www.wikidata.org"
     },
     {
-      "id": 196,
+      "id": 195,
       "name": "Fundación Juan March",
       "type": "Foundation",
       "country": "Spain",
       "website": "https://www.march.es"
     },
     {
-      "id": 197,
+      "id": 196,
       "name": "Federal Ministry for Arts, Culture, the Civil Service and Sport",
       "type": "Government",
       "country": "Austria",
       "website": "https://www.bmwkms.gv.at"
     },
     {
-      "id": 198,
+      "id": 197,
       "name": "ARVO Foundation for Eye Research",
       "type": "Foundation",
       "country": null,
       "website": "https://www.wikidata.org"
     },
     {
-      "id": 199,
+      "id": 198,
       "name": "Retina Research Foundation",
       "type": "Foundation",
       "country": null,
       "website": "https://retinaresearchfnd.org"
     },
     {
-      "id": 200,
+      "id": 199,
       "name": "University of Cambridge",
       "type": "University",
       "country": null,
       "website": "https://www.wikidata.org"
     },
     {
-      "id": 201,
+      "id": 200,
       "name": "Pembroke College",
       "type": "University",
       "country": null,
       "website": "https://www.wikidata.org"
     },
     {
-      "id": 202,
+      "id": 201,
       "name": "Brian C Jensen",
       "type": "Other",
       "country": null,
       "website": "https://www.wikidata.org"
     },
     {
-      "id": 203,
+      "id": 202,
       "name": "Berel Farkas",
       "type": "Other",
       "country": null,
       "website": "https://www.wikidata.org"
     },
     {
-      "id": 204,
+      "id": 203,
       "name": "Menachem Silber",
       "type": "Other",
       "country": null,
+      "website": "https://www.wikidata.org"
+    },
+    {
+      "id": 204,
+      "name": "Accademia Atestina di Belle Arti",
+      "type": "Other",
+      "country": "Italy",
       "website": "https://www.wikidata.org"
     },
     {
@@ -5871,7 +5871,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10002,
@@ -5916,7 +5916,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10003,
@@ -5961,7 +5961,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10004,
@@ -6006,7 +6006,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10005,
@@ -6051,7 +6051,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10006,
@@ -6096,7 +6096,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10007,
@@ -6141,7 +6141,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10008,
@@ -6186,7 +6186,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10520,
@@ -6231,7 +6231,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10009,
@@ -6276,7 +6276,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10010,
@@ -6321,7 +6321,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10011,
@@ -6366,7 +6366,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10012,
@@ -6411,7 +6411,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10013,
@@ -6456,7 +6456,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10014,
@@ -6501,7 +6501,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10015,
@@ -6546,7 +6546,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10016,
@@ -6591,7 +6591,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10017,
@@ -6636,7 +6636,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10018,
@@ -6681,7 +6681,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10019,
@@ -6726,7 +6726,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10020,
@@ -6771,7 +6771,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10021,
@@ -6816,7 +6816,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10022,
@@ -6861,7 +6861,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10023,
@@ -6906,7 +6906,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10024,
@@ -6951,7 +6951,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10025,
@@ -6996,7 +6996,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10026,
@@ -7041,7 +7041,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10027,
@@ -7086,7 +7086,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10028,
@@ -7131,7 +7131,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10029,
@@ -7176,7 +7176,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10030,
@@ -7221,7 +7221,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10532,
@@ -7266,7 +7266,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10031,
@@ -7311,7 +7311,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10032,
@@ -7356,7 +7356,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10033,
@@ -7401,7 +7401,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10034,
@@ -7446,7 +7446,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10035,
@@ -7491,7 +7491,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10036,
@@ -7536,7 +7536,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10037,
@@ -7581,7 +7581,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10533,
@@ -7626,7 +7626,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10534,
@@ -7671,7 +7671,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10446,
@@ -7716,7 +7716,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10447,
@@ -7761,16 +7761,16 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
-      "id": 10045,
-      "name": "Hemmung der Interferon-vermittelten Virusabwehr durch das E6-Protein des humanen Papillomvirus 16",
-      "provider": "German Research Foundation",
-      "type": "Foundation",
+      "id": 10125,
+      "name": "Albrecht Lempp Scholarship",
+      "provider": "Literarisches Colloquium Berlin",
+      "type": "Other",
       "scope": "International",
       "hostCountries": [
-        "Not specified"
+        "Poland"
       ],
       "currency": "INR",
       "amountOriginal": null,
@@ -7797,16 +7797,16 @@
       "specialEligibility": "",
       "requires": null,
       "gender": "All",
-      "description": "Research project",
+      "description": "Annual literary scholarship of LCB in Berlin for Polish and German writers and translators Established 2013.",
       "documents": [],
       "process": "See the official page for how to apply.",
-      "officialUrl": "https://www.wikidata.org/wiki/Q116073361",
+      "officialUrl": "https://lcb.de/foerderung/albrecht-lempp-stipendium/",
       "sources": [
-        "https://www.wikidata.org/wiki/Q116073361"
+        "https://www.wikidata.org/wiki/Q112121422"
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10508,
@@ -7851,7 +7851,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10126,
@@ -7896,7 +7896,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10044,
@@ -7941,7 +7941,232 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
+    },
+    {
+      "id": 10084,
+      "name": "Lendület (Momentum) Research Programme",
+      "provider": "Hungarian Academy of Sciences",
+      "type": "Other",
+      "scope": "International",
+      "hostCountries": [
+        "Hungary"
+      ],
+      "currency": "INR",
+      "amountOriginal": null,
+      "amount": null,
+      "amountNote": "Not provided by this data source - see the official page",
+      "amountPeriod": "Annual",
+      "awards": null,
+      "deadline": null,
+      "deadlineNote": "Not provided by this data source",
+      "educationLevel": [],
+      "fields": [
+        "All Fields"
+      ],
+      "states": [
+        "All India"
+      ],
+      "nationalities": [
+        "Any country"
+      ],
+      "maxIncome": null,
+      "minimumPercentage": null,
+      "category": "Other",
+      "socialCategories": [],
+      "specialEligibility": "",
+      "requires": null,
+      "gender": "All",
+      "description": "Support programme for young scientists by the Hungarian Academy of Sciences Established 2009.",
+      "documents": [],
+      "process": "See the official page for how to apply.",
+      "officialUrl": "http://mta.hu/lendulet",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q55216395"
+      ],
+      "lastVerified": null,
+      "dataSource": "wikidata",
+      "fetchedAt": "2026-12-13T16:26:33Z"
+    },
+    {
+      "id": 10085,
+      "name": "Harold McPheeters Scholarship",
+      "provider": "National Organization for Human Services",
+      "type": "Other",
+      "scope": "International",
+      "hostCountries": [
+        "United States"
+      ],
+      "currency": "INR",
+      "amountOriginal": null,
+      "amount": null,
+      "amountNote": "Not provided by this data source - see the official page",
+      "amountPeriod": "Annual",
+      "awards": null,
+      "deadline": null,
+      "deadlineNote": "Not provided by this data source",
+      "educationLevel": [],
+      "fields": [
+        "All Fields"
+      ],
+      "states": [
+        "All India"
+      ],
+      "nationalities": [
+        "Any country"
+      ],
+      "maxIncome": null,
+      "minimumPercentage": null,
+      "category": "Other",
+      "socialCategories": [],
+      "specialEligibility": "",
+      "requires": null,
+      "gender": "All",
+      "description": "Scholarship listed on Wikidata.",
+      "documents": [],
+      "process": "See the official page for how to apply.",
+      "officialUrl": "http://www.nationalhumanservices.org/index.php?option=com_content&view=article&id=52",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q55379474"
+      ],
+      "lastVerified": null,
+      "dataSource": "wikidata",
+      "fetchedAt": "2026-12-13T16:26:33Z"
+    },
+    {
+      "id": 10086,
+      "name": "Stadtschreiberstipendium",
+      "provider": "Not specified",
+      "type": "Other",
+      "scope": "International",
+      "hostCountries": [
+        "Not specified"
+      ],
+      "currency": "INR",
+      "amountOriginal": null,
+      "amount": null,
+      "amountNote": "Not provided by this data source - see the official page",
+      "amountPeriod": "Annual",
+      "awards": null,
+      "deadline": null,
+      "deadlineNote": "Not provided by this data source",
+      "educationLevel": [],
+      "fields": [
+        "All Fields"
+      ],
+      "states": [
+        "All India"
+      ],
+      "nationalities": [
+        "Any country"
+      ],
+      "maxIncome": null,
+      "minimumPercentage": null,
+      "category": "Other",
+      "socialCategories": [],
+      "specialEligibility": "",
+      "requires": null,
+      "gender": "All",
+      "description": "Scholarship, part of Ingeborg Bachmann Prize",
+      "documents": [],
+      "process": "See the official page for how to apply.",
+      "officialUrl": "https://www.wikidata.org/wiki/Q55429862",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q55429862"
+      ],
+      "lastVerified": null,
+      "dataSource": "wikidata",
+      "fetchedAt": "2026-12-13T16:26:33Z"
+    },
+    {
+      "id": 10087,
+      "name": "Statira Biggs Scholarship",
+      "provider": "Not specified",
+      "type": "Other",
+      "scope": "International",
+      "hostCountries": [
+        "Not specified"
+      ],
+      "currency": "INR",
+      "amountOriginal": null,
+      "amount": null,
+      "amountNote": "Not provided by this data source - see the official page",
+      "amountPeriod": "Annual",
+      "awards": null,
+      "deadline": null,
+      "deadlineNote": "Not provided by this data source",
+      "educationLevel": [],
+      "fields": [
+        "All Fields"
+      ],
+      "states": [
+        "All India"
+      ],
+      "nationalities": [
+        "Any country"
+      ],
+      "maxIncome": null,
+      "minimumPercentage": null,
+      "category": "Other",
+      "socialCategories": [],
+      "specialEligibility": "",
+      "requires": null,
+      "gender": "All",
+      "description": "Scholarship at the University of Washington for students from China, Japan, or Korea",
+      "documents": [],
+      "process": "See the official page for how to apply.",
+      "officialUrl": "https://www.wikidata.org/wiki/Q56271766",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q56271766"
+      ],
+      "lastVerified": null,
+      "dataSource": "wikidata",
+      "fetchedAt": "2026-12-13T16:26:33Z"
+    },
+    {
+      "id": 10088,
+      "name": "Savings Bank Foundation DNB's art grant",
+      "provider": "Not specified",
+      "type": "Other",
+      "scope": "International",
+      "hostCountries": [
+        "Norway"
+      ],
+      "currency": "INR",
+      "amountOriginal": null,
+      "amount": null,
+      "amountNote": "Not provided by this data source - see the official page",
+      "amountPeriod": "Annual",
+      "awards": null,
+      "deadline": null,
+      "deadlineNote": "Not provided by this data source",
+      "educationLevel": [],
+      "fields": [
+        "All Fields"
+      ],
+      "states": [
+        "All India"
+      ],
+      "nationalities": [
+        "Any country"
+      ],
+      "maxIncome": null,
+      "minimumPercentage": null,
+      "category": "Other",
+      "socialCategories": [],
+      "specialEligibility": "",
+      "requires": null,
+      "gender": "All",
+      "description": "Scholarship listed on Wikidata. Established 2008.",
+      "documents": [],
+      "process": "See the official page for how to apply.",
+      "officialUrl": "https://www.wikidata.org/wiki/Q56405387",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q56405387"
+      ],
+      "lastVerified": null,
+      "dataSource": "wikidata",
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10089,
@@ -7986,7 +8211,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10090,
@@ -8031,7 +8256,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10091,
@@ -8076,7 +8301,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10092,
@@ -8121,7 +8346,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10093,
@@ -8166,7 +8391,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10094,
@@ -8211,7 +8436,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10095,
@@ -8256,7 +8481,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10096,
@@ -8301,7 +8526,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10097,
@@ -8346,7 +8571,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10098,
@@ -8391,7 +8616,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10099,
@@ -8436,7 +8661,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10100,
@@ -8481,7 +8706,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10101,
@@ -8528,7 +8753,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10102,
@@ -8573,7 +8798,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10103,
@@ -8618,7 +8843,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10104,
@@ -8663,7 +8888,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10105,
@@ -8708,7 +8933,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10106,
@@ -8753,7 +8978,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10107,
@@ -8798,7 +9023,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10108,
@@ -8843,7 +9068,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10109,
@@ -8888,7 +9113,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10110,
@@ -8933,7 +9158,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10111,
@@ -8978,7 +9203,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10112,
@@ -9023,7 +9248,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10113,
@@ -9068,7 +9293,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10114,
@@ -9113,7 +9338,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10115,
@@ -9158,7 +9383,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10116,
@@ -9203,7 +9428,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10117,
@@ -9248,7 +9473,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10118,
@@ -9293,7 +9518,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10119,
@@ -9338,7 +9563,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10120,
@@ -9383,7 +9608,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10121,
@@ -9428,7 +9653,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10122,
@@ -9473,7 +9698,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10123,
@@ -9518,16 +9743,16 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
-      "id": 10124,
-      "name": "University Postgraduate Programme",
-      "provider": "Not specified",
-      "type": "Other",
+      "id": 10045,
+      "name": "Hemmung der Interferon-vermittelten Virusabwehr durch das E6-Protein des humanen Papillomvirus 16",
+      "provider": "German Research Foundation",
+      "type": "Foundation",
       "scope": "International",
       "hostCountries": [
-        "China"
+        "Not specified"
       ],
       "currency": "INR",
       "amountOriginal": null,
@@ -9554,61 +9779,16 @@
       "specialEligibility": "",
       "requires": null,
       "gender": "All",
-      "description": "Scholarship",
+      "description": "Research project",
       "documents": [],
       "process": "See the official page for how to apply.",
-      "officialUrl": "https://www.wikidata.org/wiki/Q112085411",
+      "officialUrl": "https://www.wikidata.org/wiki/Q116073361",
       "sources": [
-        "https://www.wikidata.org/wiki/Q112085411"
+        "https://www.wikidata.org/wiki/Q116073361"
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
-    },
-    {
-      "id": 10125,
-      "name": "Albrecht Lempp Scholarship",
-      "provider": "Literarisches Colloquium Berlin",
-      "type": "Other",
-      "scope": "International",
-      "hostCountries": [
-        "Poland"
-      ],
-      "currency": "INR",
-      "amountOriginal": null,
-      "amount": null,
-      "amountNote": "Not provided by this data source - see the official page",
-      "amountPeriod": "Annual",
-      "awards": null,
-      "deadline": null,
-      "deadlineNote": "Not provided by this data source",
-      "educationLevel": [],
-      "fields": [
-        "All Fields"
-      ],
-      "states": [
-        "All India"
-      ],
-      "nationalities": [
-        "Any country"
-      ],
-      "maxIncome": null,
-      "minimumPercentage": null,
-      "category": "Other",
-      "socialCategories": [],
-      "specialEligibility": "",
-      "requires": null,
-      "gender": "All",
-      "description": "Annual literary scholarship of LCB in Berlin for Polish and German writers and translators Established 2013.",
-      "documents": [],
-      "process": "See the official page for how to apply.",
-      "officialUrl": "https://lcb.de/foerderung/albrecht-lempp-stipendium/",
-      "sources": [
-        "https://www.wikidata.org/wiki/Q112121422"
-      ],
-      "lastVerified": null,
-      "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10426,
@@ -9653,7 +9833,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10449,
@@ -9698,7 +9878,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10450,
@@ -9743,7 +9923,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10040,
@@ -9788,7 +9968,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10041,
@@ -9833,7 +10013,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10042,
@@ -9878,7 +10058,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10043,
@@ -9923,7 +10103,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10451,
@@ -9968,7 +10148,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10452,
@@ -10013,7 +10193,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10046,
@@ -10058,7 +10238,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10047,
@@ -10103,7 +10283,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10048,
@@ -10148,7 +10328,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10049,
@@ -10193,7 +10373,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10050,
@@ -10238,7 +10418,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10051,
@@ -10283,7 +10463,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10052,
@@ -10328,7 +10508,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10053,
@@ -10373,7 +10553,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10054,
@@ -10418,7 +10598,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10055,
@@ -10463,7 +10643,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10056,
@@ -10508,7 +10688,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10057,
@@ -10553,7 +10733,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10058,
@@ -10598,7 +10778,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10059,
@@ -10643,7 +10823,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10060,
@@ -10688,7 +10868,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10061,
@@ -10733,7 +10913,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10062,
@@ -10778,7 +10958,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10063,
@@ -10823,7 +11003,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10064,
@@ -10868,7 +11048,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10528,
@@ -10913,7 +11093,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10065,
@@ -10958,7 +11138,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10066,
@@ -11003,7 +11183,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10067,
@@ -11048,7 +11228,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10068,
@@ -11094,7 +11274,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10069,
@@ -11139,7 +11319,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10070,
@@ -11185,7 +11365,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10071,
@@ -11230,7 +11410,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10072,
@@ -11275,7 +11455,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10073,
@@ -11320,7 +11500,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10074,
@@ -11365,7 +11545,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10075,
@@ -11410,7 +11590,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10076,
@@ -11455,7 +11635,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10077,
@@ -11500,7 +11680,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10078,
@@ -11545,7 +11725,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10079,
@@ -11590,7 +11770,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10080,
@@ -11635,7 +11815,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10081,
@@ -11680,7 +11860,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10082,
@@ -11725,7 +11905,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10083,
@@ -11770,7 +11950,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10127,
@@ -11815,52 +11995,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
-    },
-    {
-      "id": 10128,
-      "name": "Singular Lagrangian varieties and related normal form problems in the semi-classical analysis of quantised integrable systems",
-      "provider": "German Research Foundation",
-      "type": "Foundation",
-      "scope": "International",
-      "hostCountries": [
-        "Not specified"
-      ],
-      "currency": "INR",
-      "amountOriginal": null,
-      "amount": null,
-      "amountNote": "Not provided by this data source - see the official page",
-      "amountPeriod": "Annual",
-      "awards": null,
-      "deadline": null,
-      "deadlineNote": "Not provided by this data source",
-      "educationLevel": [],
-      "fields": [
-        "All Fields"
-      ],
-      "states": [
-        "All India"
-      ],
-      "nationalities": [
-        "Any country"
-      ],
-      "maxIncome": null,
-      "minimumPercentage": null,
-      "category": "Other",
-      "socialCategories": [],
-      "specialEligibility": "",
-      "requires": null,
-      "gender": "All",
-      "description": "Scholarship listed on Wikidata.",
-      "documents": [],
-      "process": "See the official page for how to apply.",
-      "officialUrl": "https://www.wikidata.org/wiki/Q116102813",
-      "sources": [
-        "https://www.wikidata.org/wiki/Q116102813"
-      ],
-      "lastVerified": null,
-      "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10129,
@@ -11905,7 +12040,52 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
+    },
+    {
+      "id": 10128,
+      "name": "Singular Lagrangian varieties and related normal form problems in the semi-classical analysis of quantised integrable systems",
+      "provider": "German Research Foundation",
+      "type": "Foundation",
+      "scope": "International",
+      "hostCountries": [
+        "Not specified"
+      ],
+      "currency": "INR",
+      "amountOriginal": null,
+      "amount": null,
+      "amountNote": "Not provided by this data source - see the official page",
+      "amountPeriod": "Annual",
+      "awards": null,
+      "deadline": null,
+      "deadlineNote": "Not provided by this data source",
+      "educationLevel": [],
+      "fields": [
+        "All Fields"
+      ],
+      "states": [
+        "All India"
+      ],
+      "nationalities": [
+        "Any country"
+      ],
+      "maxIncome": null,
+      "minimumPercentage": null,
+      "category": "Other",
+      "socialCategories": [],
+      "specialEligibility": "",
+      "requires": null,
+      "gender": "All",
+      "description": "Scholarship listed on Wikidata.",
+      "documents": [],
+      "process": "See the official page for how to apply.",
+      "officialUrl": "https://www.wikidata.org/wiki/Q116102813",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q116102813"
+      ],
+      "lastVerified": null,
+      "dataSource": "wikidata",
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10132,
@@ -11950,52 +12130,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
-    },
-    {
-      "id": 10133,
-      "name": "Louis Forman RSM Fellowship Award",
-      "provider": "Royal Society of Medicine",
-      "type": "Foundation",
-      "scope": "International",
-      "hostCountries": [
-        "United Kingdom"
-      ],
-      "currency": "INR",
-      "amountOriginal": null,
-      "amount": null,
-      "amountNote": "Not provided by this data source - see the official page",
-      "amountPeriod": "Annual",
-      "awards": null,
-      "deadline": null,
-      "deadlineNote": "Not provided by this data source",
-      "educationLevel": [],
-      "fields": [
-        "All Fields"
-      ],
-      "states": [
-        "All India"
-      ],
-      "nationalities": [
-        "Any country"
-      ],
-      "maxIncome": null,
-      "minimumPercentage": null,
-      "category": "Other",
-      "socialCategories": [],
-      "specialEligibility": "",
-      "requires": null,
-      "gender": "All",
-      "description": "Dermatology award in the UK",
-      "documents": [],
-      "process": "See the official page for how to apply.",
-      "officialUrl": "https://www.wikidata.org/wiki/Q116133874",
-      "sources": [
-        "https://www.wikidata.org/wiki/Q116133874"
-      ],
-      "lastVerified": null,
-      "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10195,
@@ -12040,7 +12175,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10196,
@@ -12085,7 +12220,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10197,
@@ -12130,7 +12265,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10198,
@@ -12175,7 +12310,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10199,
@@ -12220,7 +12355,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10200,
@@ -12265,7 +12400,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10201,
@@ -12310,7 +12445,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10473,
@@ -12355,7 +12490,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10474,
@@ -12400,7 +12535,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10134,
@@ -12445,7 +12580,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10135,
@@ -12490,7 +12625,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10136,
@@ -12535,7 +12670,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10137,
@@ -12580,7 +12715,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10138,
@@ -12625,7 +12760,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10139,
@@ -12670,7 +12805,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10140,
@@ -12715,7 +12850,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10141,
@@ -12760,7 +12895,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10142,
@@ -12805,7 +12940,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10143,
@@ -12850,7 +12985,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10144,
@@ -12895,7 +13030,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10537,
@@ -12940,7 +13075,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10145,
@@ -12985,7 +13120,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10146,
@@ -13030,7 +13165,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10147,
@@ -13075,7 +13210,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10148,
@@ -13120,7 +13255,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10149,
@@ -13165,7 +13300,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10150,
@@ -13210,7 +13345,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10151,
@@ -13255,7 +13390,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10152,
@@ -13300,7 +13435,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10153,
@@ -13345,7 +13480,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10154,
@@ -13390,7 +13525,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10155,
@@ -13435,7 +13570,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10156,
@@ -13480,7 +13615,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10157,
@@ -13525,7 +13660,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10158,
@@ -13570,7 +13705,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10159,
@@ -13615,7 +13750,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10160,
@@ -13660,7 +13795,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10161,
@@ -13705,7 +13840,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10162,
@@ -13750,7 +13885,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10163,
@@ -13795,7 +13930,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10164,
@@ -13840,7 +13975,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10165,
@@ -13885,7 +14020,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10166,
@@ -13930,7 +14065,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10167,
@@ -13975,7 +14110,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10168,
@@ -14020,7 +14155,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10169,
@@ -14065,7 +14200,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10170,
@@ -14110,7 +14245,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10171,
@@ -14155,7 +14290,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10172,
@@ -14200,7 +14335,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10173,
@@ -14245,7 +14380,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10174,
@@ -14290,7 +14425,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10175,
@@ -14335,7 +14470,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10176,
@@ -14380,7 +14515,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10177,
@@ -14425,7 +14560,52 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
+    },
+    {
+      "id": 10133,
+      "name": "Louis Forman RSM Fellowship Award",
+      "provider": "Royal Society of Medicine",
+      "type": "Foundation",
+      "scope": "International",
+      "hostCountries": [
+        "United Kingdom"
+      ],
+      "currency": "INR",
+      "amountOriginal": null,
+      "amount": null,
+      "amountNote": "Not provided by this data source - see the official page",
+      "amountPeriod": "Annual",
+      "awards": null,
+      "deadline": null,
+      "deadlineNote": "Not provided by this data source",
+      "educationLevel": [],
+      "fields": [
+        "All Fields"
+      ],
+      "states": [
+        "All India"
+      ],
+      "nationalities": [
+        "Any country"
+      ],
+      "maxIncome": null,
+      "minimumPercentage": null,
+      "category": "Other",
+      "socialCategories": [],
+      "specialEligibility": "",
+      "requires": null,
+      "gender": "All",
+      "description": "Dermatology award in the UK",
+      "documents": [],
+      "process": "See the official page for how to apply.",
+      "officialUrl": "https://www.wikidata.org/wiki/Q116133874",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q116133874"
+      ],
+      "lastVerified": null,
+      "dataSource": "wikidata",
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10188,
@@ -14470,7 +14650,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10189,
@@ -14515,7 +14695,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10190,
@@ -14560,7 +14740,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10191,
@@ -14605,7 +14785,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10192,
@@ -14650,7 +14830,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10193,
@@ -14695,7 +14875,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10194,
@@ -14740,7 +14920,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10218,
@@ -14785,7 +14965,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10219,
@@ -14830,7 +15010,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10220,
@@ -14875,7 +15055,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10221,
@@ -14920,7 +15100,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10222,
@@ -14965,7 +15145,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10223,
@@ -15010,7 +15190,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10224,
@@ -15055,7 +15235,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10225,
@@ -15100,7 +15280,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10226,
@@ -15145,7 +15325,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10227,
@@ -15190,7 +15370,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10228,
@@ -15235,7 +15415,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10229,
@@ -15280,7 +15460,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10230,
@@ -15325,7 +15505,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10231,
@@ -15370,7 +15550,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10232,
@@ -15415,7 +15595,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10233,
@@ -15460,7 +15640,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10234,
@@ -15505,7 +15685,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10235,
@@ -15550,7 +15730,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10236,
@@ -15595,7 +15775,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10237,
@@ -15640,7 +15820,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10238,
@@ -15685,7 +15865,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10239,
@@ -15730,7 +15910,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10240,
@@ -15775,7 +15955,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10241,
@@ -15820,7 +16000,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10242,
@@ -15865,7 +16045,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10243,
@@ -15910,7 +16090,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10244,
@@ -15955,7 +16135,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10245,
@@ -16000,7 +16180,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10246,
@@ -16045,7 +16225,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10247,
@@ -16090,7 +16270,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10248,
@@ -16135,7 +16315,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10249,
@@ -16180,7 +16360,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10250,
@@ -16225,7 +16405,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10251,
@@ -16270,7 +16450,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10252,
@@ -16315,7 +16495,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10253,
@@ -16360,7 +16540,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10254,
@@ -16405,7 +16585,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10255,
@@ -16450,7 +16630,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10256,
@@ -16495,7 +16675,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10257,
@@ -16540,7 +16720,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10258,
@@ -16585,7 +16765,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10259,
@@ -16630,7 +16810,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10260,
@@ -16676,7 +16856,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10261,
@@ -16721,7 +16901,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10262,
@@ -16766,7 +16946,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10263,
@@ -16812,7 +16992,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10264,
@@ -16857,7 +17037,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10265,
@@ -16902,7 +17082,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10266,
@@ -16947,7 +17127,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10267,
@@ -16992,7 +17172,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10268,
@@ -17037,7 +17217,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10269,
@@ -17082,7 +17262,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10270,
@@ -17127,7 +17307,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10271,
@@ -17172,7 +17352,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10272,
@@ -17217,7 +17397,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10273,
@@ -17262,7 +17442,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10274,
@@ -17307,7 +17487,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10275,
@@ -17352,7 +17532,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10276,
@@ -17397,7 +17577,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10277,
@@ -17442,7 +17622,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10278,
@@ -17487,7 +17667,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10279,
@@ -17532,7 +17712,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10280,
@@ -17577,7 +17757,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10281,
@@ -17622,7 +17802,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10282,
@@ -17667,7 +17847,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10283,
@@ -17712,7 +17892,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10284,
@@ -17757,7 +17937,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10285,
@@ -17802,7 +17982,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10286,
@@ -17847,7 +18027,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10287,
@@ -17892,7 +18072,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10288,
@@ -17937,7 +18117,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10503,
@@ -17982,7 +18162,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10504,
@@ -18027,7 +18207,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10289,
@@ -18072,7 +18252,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10290,
@@ -18117,7 +18297,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10291,
@@ -18162,7 +18342,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10292,
@@ -18207,7 +18387,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10293,
@@ -18252,7 +18432,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10294,
@@ -18297,7 +18477,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10295,
@@ -18342,7 +18522,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10296,
@@ -18387,7 +18567,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10297,
@@ -18432,7 +18612,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10298,
@@ -18477,7 +18657,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10299,
@@ -18522,7 +18702,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10300,
@@ -18567,7 +18747,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10301,
@@ -18612,7 +18792,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10302,
@@ -18657,7 +18837,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10303,
@@ -18702,7 +18882,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10304,
@@ -18747,7 +18927,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10305,
@@ -18792,7 +18972,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10306,
@@ -18837,7 +19017,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10307,
@@ -18882,7 +19062,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10308,
@@ -18927,7 +19107,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10309,
@@ -18972,7 +19152,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10381,
@@ -19017,7 +19197,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10382,
@@ -19062,7 +19242,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10130,
@@ -19107,7 +19287,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10517,
@@ -19152,7 +19332,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10131,
@@ -19197,7 +19377,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10383,
@@ -19242,7 +19422,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10384,
@@ -19287,7 +19467,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10385,
@@ -19332,7 +19512,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10386,
@@ -19377,7 +19557,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10387,
@@ -19422,7 +19602,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10388,
@@ -19467,7 +19647,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10389,
@@ -19512,7 +19692,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10390,
@@ -19557,7 +19737,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10391,
@@ -19602,7 +19782,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10392,
@@ -19647,7 +19827,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10393,
@@ -19692,7 +19872,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10394,
@@ -19737,7 +19917,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10395,
@@ -19782,7 +19962,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10396,
@@ -19827,7 +20007,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10397,
@@ -19872,7 +20052,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10398,
@@ -19917,7 +20097,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10399,
@@ -19962,7 +20142,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10400,
@@ -20007,7 +20187,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10401,
@@ -20052,7 +20232,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10402,
@@ -20097,7 +20277,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10403,
@@ -20142,7 +20322,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10404,
@@ -20187,7 +20367,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10405,
@@ -20232,7 +20412,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10406,
@@ -20277,7 +20457,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10407,
@@ -20322,7 +20502,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10408,
@@ -20367,7 +20547,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10409,
@@ -20412,7 +20592,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10410,
@@ -20457,7 +20637,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10411,
@@ -20502,7 +20682,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10412,
@@ -20547,7 +20727,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10413,
@@ -20592,7 +20772,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10414,
@@ -20637,7 +20817,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10415,
@@ -20682,7 +20862,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10416,
@@ -20727,7 +20907,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10417,
@@ -20772,7 +20952,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10418,
@@ -20817,7 +20997,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10419,
@@ -20862,7 +21042,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10420,
@@ -20907,7 +21087,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10421,
@@ -20952,7 +21132,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10422,
@@ -20997,7 +21177,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10423,
@@ -21042,7 +21222,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10424,
@@ -21087,7 +21267,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10425,
@@ -21132,7 +21312,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10427,
@@ -21177,7 +21357,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10428,
@@ -21222,7 +21402,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10429,
@@ -21267,7 +21447,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10430,
@@ -21312,7 +21492,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10431,
@@ -21357,7 +21537,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10432,
@@ -21402,7 +21582,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10433,
@@ -21447,7 +21627,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10434,
@@ -21492,7 +21672,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10438,
@@ -21537,7 +21717,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10453,
@@ -21582,7 +21762,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10454,
@@ -21627,7 +21807,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10455,
@@ -21672,7 +21852,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10456,
@@ -21717,7 +21897,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10439,
@@ -21762,7 +21942,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10440,
@@ -21807,7 +21987,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10441,
@@ -21852,7 +22032,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10535,
@@ -21897,7 +22077,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10442,
@@ -21942,7 +22122,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10443,
@@ -21987,7 +22167,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10444,
@@ -22032,7 +22212,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10445,
@@ -22077,7 +22257,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10529,
@@ -22122,7 +22302,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10448,
@@ -22167,7 +22347,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10522,
@@ -22212,7 +22392,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10521,
@@ -22257,7 +22437,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10038,
@@ -22302,7 +22482,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10039,
@@ -22347,7 +22527,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10536,
@@ -22392,106 +22572,16 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
-      "id": 10084,
-      "name": "Lendület (Momentum) Research Programme",
-      "provider": "Hungarian Academy of Sciences",
-      "type": "Other",
-      "scope": "International",
-      "hostCountries": [
-        "Hungary"
-      ],
-      "currency": "INR",
-      "amountOriginal": null,
-      "amount": null,
-      "amountNote": "Not provided by this data source - see the official page",
-      "amountPeriod": "Annual",
-      "awards": null,
-      "deadline": null,
-      "deadlineNote": "Not provided by this data source",
-      "educationLevel": [],
-      "fields": [
-        "All Fields"
-      ],
-      "states": [
-        "All India"
-      ],
-      "nationalities": [
-        "Any country"
-      ],
-      "maxIncome": null,
-      "minimumPercentage": null,
-      "category": "Other",
-      "socialCategories": [],
-      "specialEligibility": "",
-      "requires": null,
-      "gender": "All",
-      "description": "Support programme for young scientists by the Hungarian Academy of Sciences Established 2009.",
-      "documents": [],
-      "process": "See the official page for how to apply.",
-      "officialUrl": "http://mta.hu/lendulet",
-      "sources": [
-        "https://www.wikidata.org/wiki/Q55216395"
-      ],
-      "lastVerified": null,
-      "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
-    },
-    {
-      "id": 10085,
-      "name": "Harold McPheeters Scholarship",
-      "provider": "National Organization for Human Services",
-      "type": "Other",
-      "scope": "International",
-      "hostCountries": [
-        "United States"
-      ],
-      "currency": "INR",
-      "amountOriginal": null,
-      "amount": null,
-      "amountNote": "Not provided by this data source - see the official page",
-      "amountPeriod": "Annual",
-      "awards": null,
-      "deadline": null,
-      "deadlineNote": "Not provided by this data source",
-      "educationLevel": [],
-      "fields": [
-        "All Fields"
-      ],
-      "states": [
-        "All India"
-      ],
-      "nationalities": [
-        "Any country"
-      ],
-      "maxIncome": null,
-      "minimumPercentage": null,
-      "category": "Other",
-      "socialCategories": [],
-      "specialEligibility": "",
-      "requires": null,
-      "gender": "All",
-      "description": "Scholarship listed on Wikidata.",
-      "documents": [],
-      "process": "See the official page for how to apply.",
-      "officialUrl": "http://www.nationalhumanservices.org/index.php?option=com_content&view=article&id=52",
-      "sources": [
-        "https://www.wikidata.org/wiki/Q55379474"
-      ],
-      "lastVerified": null,
-      "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
-    },
-    {
-      "id": 10086,
-      "name": "Stadtschreiberstipendium",
+      "id": 10124,
+      "name": "University Postgraduate Programme",
       "provider": "Not specified",
       "type": "Other",
       "scope": "International",
       "hostCountries": [
-        "Not specified"
+        "China"
       ],
       "currency": "INR",
       "amountOriginal": null,
@@ -22518,151 +22608,16 @@
       "specialEligibility": "",
       "requires": null,
       "gender": "All",
-      "description": "Scholarship, part of Ingeborg Bachmann Prize",
+      "description": "Scholarship",
       "documents": [],
       "process": "See the official page for how to apply.",
-      "officialUrl": "https://www.wikidata.org/wiki/Q55429862",
+      "officialUrl": "https://www.wikidata.org/wiki/Q112085411",
       "sources": [
-        "https://www.wikidata.org/wiki/Q55429862"
+        "https://www.wikidata.org/wiki/Q112085411"
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
-    },
-    {
-      "id": 10087,
-      "name": "Statira Biggs Scholarship",
-      "provider": "Not specified",
-      "type": "Other",
-      "scope": "International",
-      "hostCountries": [
-        "Not specified"
-      ],
-      "currency": "INR",
-      "amountOriginal": null,
-      "amount": null,
-      "amountNote": "Not provided by this data source - see the official page",
-      "amountPeriod": "Annual",
-      "awards": null,
-      "deadline": null,
-      "deadlineNote": "Not provided by this data source",
-      "educationLevel": [],
-      "fields": [
-        "All Fields"
-      ],
-      "states": [
-        "All India"
-      ],
-      "nationalities": [
-        "Any country"
-      ],
-      "maxIncome": null,
-      "minimumPercentage": null,
-      "category": "Other",
-      "socialCategories": [],
-      "specialEligibility": "",
-      "requires": null,
-      "gender": "All",
-      "description": "Scholarship at the University of Washington for students from China, Japan, or Korea",
-      "documents": [],
-      "process": "See the official page for how to apply.",
-      "officialUrl": "https://www.wikidata.org/wiki/Q56271766",
-      "sources": [
-        "https://www.wikidata.org/wiki/Q56271766"
-      ],
-      "lastVerified": null,
-      "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
-    },
-    {
-      "id": 10088,
-      "name": "Savings Bank Foundation DNB's art grant",
-      "provider": "Not specified",
-      "type": "Other",
-      "scope": "International",
-      "hostCountries": [
-        "Norway"
-      ],
-      "currency": "INR",
-      "amountOriginal": null,
-      "amount": null,
-      "amountNote": "Not provided by this data source - see the official page",
-      "amountPeriod": "Annual",
-      "awards": null,
-      "deadline": null,
-      "deadlineNote": "Not provided by this data source",
-      "educationLevel": [],
-      "fields": [
-        "All Fields"
-      ],
-      "states": [
-        "All India"
-      ],
-      "nationalities": [
-        "Any country"
-      ],
-      "maxIncome": null,
-      "minimumPercentage": null,
-      "category": "Other",
-      "socialCategories": [],
-      "specialEligibility": "",
-      "requires": null,
-      "gender": "All",
-      "description": "Scholarship listed on Wikidata. Established 2008.",
-      "documents": [],
-      "process": "See the official page for how to apply.",
-      "officialUrl": "https://www.wikidata.org/wiki/Q56405387",
-      "sources": [
-        "https://www.wikidata.org/wiki/Q56405387"
-      ],
-      "lastVerified": null,
-      "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
-    },
-    {
-      "id": 10185,
-      "name": "Premio Poletti (Modena)",
-      "provider": "Accademia Atestina di Belle Arti",
-      "type": "Other",
-      "scope": "International",
-      "hostCountries": [
-        "Italy"
-      ],
-      "currency": "INR",
-      "amountOriginal": null,
-      "amount": null,
-      "amountNote": "Not provided by this data source - see the official page",
-      "amountPeriod": "Annual",
-      "awards": null,
-      "deadline": null,
-      "deadlineNote": "Not provided by this data source",
-      "educationLevel": [],
-      "fields": [
-        "All Fields"
-      ],
-      "states": [
-        "All India"
-      ],
-      "nationalities": [
-        "Any country"
-      ],
-      "maxIncome": null,
-      "minimumPercentage": null,
-      "category": "Other",
-      "socialCategories": [],
-      "specialEligibility": "",
-      "requires": null,
-      "gender": "All",
-      "description": "Former art award and scolarship given by the Accademia Atestina di Belle Arti (Modena) Established 1866.",
-      "documents": [],
-      "process": "See the official page for how to apply.",
-      "officialUrl": "https://www.wikidata.org/wiki/Q140936963",
-      "sources": [
-        "https://www.wikidata.org/wiki/Q140936963"
-      ],
-      "lastVerified": null,
-      "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10186,
@@ -22707,7 +22662,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10187,
@@ -22752,7 +22707,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10470,
@@ -22797,7 +22752,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10471,
@@ -22842,7 +22797,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10472,
@@ -22887,7 +22842,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10469,
@@ -22932,7 +22887,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10457,
@@ -22977,7 +22932,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10458,
@@ -23022,7 +22977,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10459,
@@ -23067,7 +23022,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10460,
@@ -23112,7 +23067,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10461,
@@ -23157,7 +23112,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10178,
@@ -23202,7 +23157,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10180,
@@ -23247,7 +23202,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10181,
@@ -23292,7 +23247,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10182,
@@ -23337,7 +23292,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10183,
@@ -23382,7 +23337,52 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
+    },
+    {
+      "id": 10185,
+      "name": "Premio Poletti (Modena)",
+      "provider": "Accademia Atestina di Belle Arti",
+      "type": "Other",
+      "scope": "International",
+      "hostCountries": [
+        "Italy"
+      ],
+      "currency": "INR",
+      "amountOriginal": null,
+      "amount": null,
+      "amountNote": "Not provided by this data source - see the official page",
+      "amountPeriod": "Annual",
+      "awards": null,
+      "deadline": null,
+      "deadlineNote": "Not provided by this data source",
+      "educationLevel": [],
+      "fields": [
+        "All Fields"
+      ],
+      "states": [
+        "All India"
+      ],
+      "nationalities": [
+        "Any country"
+      ],
+      "maxIncome": null,
+      "minimumPercentage": null,
+      "category": "Other",
+      "socialCategories": [],
+      "specialEligibility": "",
+      "requires": null,
+      "gender": "All",
+      "description": "Former art award and scolarship given by the Accademia Atestina di Belle Arti (Modena) Established 1866.",
+      "documents": [],
+      "process": "See the official page for how to apply.",
+      "officialUrl": "https://www.wikidata.org/wiki/Q140936963",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q140936963"
+      ],
+      "lastVerified": null,
+      "dataSource": "wikidata",
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10475,
@@ -23427,7 +23427,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10312,
@@ -23472,7 +23472,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10313,
@@ -23517,7 +23517,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10464,
@@ -23562,7 +23562,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10465,
@@ -23607,7 +23607,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10466,
@@ -23652,7 +23652,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10502,
@@ -23697,7 +23697,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10467,
@@ -23742,7 +23742,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10468,
@@ -23787,7 +23787,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10507,
@@ -23832,7 +23832,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10510,
@@ -23877,7 +23877,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10511,
@@ -23922,7 +23922,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10512,
@@ -23967,7 +23967,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10513,
@@ -24012,7 +24012,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10514,
@@ -24057,7 +24057,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10515,
@@ -24102,7 +24102,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10516,
@@ -24147,7 +24147,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10518,
@@ -24192,7 +24192,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10519,
@@ -24237,7 +24237,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10523,
@@ -24282,7 +24282,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10524,
@@ -24327,7 +24327,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10525,
@@ -24372,7 +24372,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10526,
@@ -24417,7 +24417,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10527,
@@ -24462,7 +24462,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10530,
@@ -24507,7 +24507,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10531,
@@ -24552,7 +24552,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10310,
@@ -24597,7 +24597,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10311,
@@ -24642,7 +24642,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10505,
@@ -24687,7 +24687,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10506,
@@ -24732,7 +24732,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10476,
@@ -24777,7 +24777,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10477,
@@ -24822,7 +24822,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10478,
@@ -24867,7 +24867,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10479,
@@ -24912,7 +24912,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10480,
@@ -24957,7 +24957,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10481,
@@ -25002,7 +25002,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10482,
@@ -25047,7 +25047,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10483,
@@ -25092,7 +25092,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10484,
@@ -25137,7 +25137,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10485,
@@ -25182,7 +25182,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10486,
@@ -25227,7 +25227,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10487,
@@ -25272,7 +25272,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10488,
@@ -25317,7 +25317,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10489,
@@ -25362,7 +25362,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10490,
@@ -25407,7 +25407,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10491,
@@ -25452,7 +25452,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10492,
@@ -25497,7 +25497,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10493,
@@ -25542,7 +25542,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10494,
@@ -25587,7 +25587,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10495,
@@ -25632,7 +25632,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10496,
@@ -25677,7 +25677,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10497,
@@ -25722,7 +25722,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10498,
@@ -25767,7 +25767,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10499,
@@ -25812,7 +25812,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10500,
@@ -25857,7 +25857,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10501,
@@ -25902,7 +25902,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10462,
@@ -25947,7 +25947,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10463,
@@ -25992,7 +25992,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10379,
@@ -26037,7 +26037,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10380,
@@ -26082,7 +26082,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10435,
@@ -26127,7 +26127,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10436,
@@ -26172,7 +26172,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10437,
@@ -26217,7 +26217,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10202,
@@ -26262,7 +26262,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10203,
@@ -26307,7 +26307,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10204,
@@ -26352,7 +26352,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10205,
@@ -26397,7 +26397,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10206,
@@ -26442,7 +26442,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10207,
@@ -26487,7 +26487,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10208,
@@ -26532,7 +26532,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10209,
@@ -26577,7 +26577,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10210,
@@ -26622,7 +26622,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10211,
@@ -26667,7 +26667,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10212,
@@ -26712,7 +26712,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10213,
@@ -26757,7 +26757,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10214,
@@ -26802,7 +26802,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10215,
@@ -26847,7 +26847,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10216,
@@ -26892,7 +26892,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10217,
@@ -26937,7 +26937,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10314,
@@ -26982,7 +26982,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10315,
@@ -27027,7 +27027,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10316,
@@ -27072,7 +27072,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10317,
@@ -27117,7 +27117,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10318,
@@ -27162,7 +27162,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10319,
@@ -27207,7 +27207,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10320,
@@ -27252,7 +27252,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10321,
@@ -27297,7 +27297,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10322,
@@ -27342,7 +27342,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10323,
@@ -27387,7 +27387,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10324,
@@ -27432,7 +27432,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10325,
@@ -27477,7 +27477,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10326,
@@ -27522,7 +27522,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10327,
@@ -27567,7 +27567,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10328,
@@ -27612,7 +27612,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10329,
@@ -27657,7 +27657,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10330,
@@ -27702,7 +27702,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10331,
@@ -27747,7 +27747,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10332,
@@ -27792,7 +27792,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10333,
@@ -27837,7 +27837,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10334,
@@ -27882,7 +27882,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10335,
@@ -27927,7 +27927,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10336,
@@ -27972,7 +27972,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10337,
@@ -28017,7 +28017,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10338,
@@ -28062,7 +28062,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10339,
@@ -28107,7 +28107,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10340,
@@ -28152,7 +28152,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10341,
@@ -28197,7 +28197,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10342,
@@ -28242,7 +28242,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10343,
@@ -28287,7 +28287,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10344,
@@ -28332,7 +28332,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10345,
@@ -28377,7 +28377,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10346,
@@ -28422,7 +28422,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10347,
@@ -28467,7 +28467,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10348,
@@ -28512,7 +28512,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10349,
@@ -28557,7 +28557,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10350,
@@ -28602,7 +28602,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10351,
@@ -28647,7 +28647,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10352,
@@ -28692,7 +28692,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10353,
@@ -28737,7 +28737,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10354,
@@ -28782,7 +28782,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10355,
@@ -28827,7 +28827,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10356,
@@ -28872,7 +28872,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10357,
@@ -28917,7 +28917,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10358,
@@ -28962,7 +28962,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10359,
@@ -29007,7 +29007,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10360,
@@ -29052,7 +29052,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10361,
@@ -29097,7 +29097,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10362,
@@ -29142,7 +29142,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10363,
@@ -29187,7 +29187,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10364,
@@ -29232,7 +29232,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10365,
@@ -29277,7 +29277,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10366,
@@ -29322,7 +29322,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10367,
@@ -29367,7 +29367,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10368,
@@ -29412,7 +29412,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10369,
@@ -29457,7 +29457,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10370,
@@ -29502,7 +29502,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10371,
@@ -29547,7 +29547,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10372,
@@ -29592,7 +29592,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10373,
@@ -29637,7 +29637,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10374,
@@ -29682,7 +29682,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10375,
@@ -29727,7 +29727,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10376,
@@ -29772,7 +29772,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10377,
@@ -29817,7 +29817,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     },
     {
       "id": 10378,
@@ -29862,7 +29862,7 @@
       ],
       "lastVerified": null,
       "dataSource": "wikidata",
-      "fetchedAt": "2026-12-11T18:31:47Z"
+      "fetchedAt": "2026-12-13T16:26:33Z"
     }
   ]
 }
