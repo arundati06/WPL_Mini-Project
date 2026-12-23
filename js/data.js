@@ -3168,7 +3168,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10002,
@@ -3213,7 +3213,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10003,
@@ -3258,7 +3258,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10004,
@@ -3303,7 +3303,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10005,
@@ -3348,7 +3348,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10006,
@@ -3393,7 +3393,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10007,
@@ -3438,7 +3438,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10008,
@@ -3483,7 +3483,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10520,
@@ -3528,7 +3528,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10009,
@@ -3573,7 +3573,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10010,
@@ -3618,7 +3618,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10011,
@@ -3663,7 +3663,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10012,
@@ -3708,7 +3708,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10013,
@@ -3753,7 +3753,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10014,
@@ -3798,7 +3798,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10015,
@@ -3843,7 +3843,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10016,
@@ -3888,7 +3888,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10017,
@@ -3933,7 +3933,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10018,
@@ -3978,7 +3978,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10019,
@@ -4023,7 +4023,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10020,
@@ -4068,7 +4068,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10021,
@@ -4113,7 +4113,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10022,
@@ -4158,7 +4158,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10023,
@@ -4203,7 +4203,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10024,
@@ -4248,7 +4248,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10025,
@@ -4293,7 +4293,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10026,
@@ -4338,7 +4338,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10027,
@@ -4383,7 +4383,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10028,
@@ -4428,7 +4428,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10029,
@@ -4473,7 +4473,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10030,
@@ -4518,7 +4518,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10532,
@@ -4563,7 +4563,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10031,
@@ -4608,7 +4608,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10032,
@@ -4653,7 +4653,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10033,
@@ -4698,7 +4698,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10034,
@@ -4743,7 +4743,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10035,
@@ -4788,7 +4788,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10036,
@@ -4833,7 +4833,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10037,
@@ -4878,7 +4878,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10533,
@@ -4923,7 +4923,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10534,
@@ -4968,7 +4968,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10446,
@@ -5013,7 +5013,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10447,
@@ -5058,16 +5058,16 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
-    "id": 10084,
-    "name": "Lendület (Momentum) Research Programme",
-    "provider": "Hungarian Academy of Sciences",
-    "type": "Other",
+    "id": 10426,
+    "name": "Thomas J. Watson Fellowship",
+    "provider": "Thomas J. Watson Foundation",
+    "type": "Foundation",
     "scope": "International",
     "hostCountries": [
-      "Hungary"
+      "United States"
     ],
     "currency": "INR",
     "amountOriginal": null,
@@ -5094,21 +5094,1823 @@ const SCHOLARSHIPS = [
     "specialEligibility": "",
     "requires": null,
     "gender": "All",
-    "description": "Support programme for young scientists by the Hungarian Academy of Sciences Established 2009.",
+    "description": "Scholarship stipend for fourth-year undergraduate overseas study",
     "documents": [],
     "process": "See the official page for how to apply.",
-    "officialUrl": "http://mta.hu/lendulet",
+    "officialUrl": "https://www.wikidata.org/wiki/Q7791165",
     "sources": [
-      "https://www.wikidata.org/wiki/Q55216395"
+      "https://www.wikidata.org/wiki/Q7791165"
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
-    "id": 10085,
-    "name": "Harold McPheeters Scholarship",
-    "provider": "National Organization for Human Services",
+    "id": 10449,
+    "name": "Vanier Canada Graduate Scholarships",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Canada"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "International Postgraduate Award",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://vanier.gc.ca/en/home-accueil.html",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7914897"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10450,
+    "name": "Vinerian Scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United Kingdom"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship awarded by the University of Oxford",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q7932458",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7932458"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10040,
+    "name": "Scholarship of the Minister of Science and Higher Education for academic performance",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q9347583",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q9347583"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10041,
+    "name": "National Program for Access to Technical Education and Employment",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Brazil"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Brazilian government programme",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q10354328",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10354328"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10042,
+    "name": "Programa Universidade para Todos",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Brazil"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship grants given by the Brazilian government based on ENEM score Established 2004.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://prouniportal.mec.gov.br/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10354358"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10043,
+    "name": "1 km Film Award",
+    "provider": "Git Scheynius",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Sweden"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q10397186",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10397186"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10451,
+    "name": "Albin Hagström Memorial Award",
+    "provider": "Royal Swedish Academy of Music",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Sweden"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata. Established 1997.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q10404350",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10404350"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10452,
+    "name": "Asa Kitok Award",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q10419080",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10419080"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10046,
+    "name": "Astrid Lindgrens Stiftelse Solkattens stipend",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Sweden"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata. Established 2001.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q10420925",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10420925"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10047,
+    "name": "Cornelis Vreeswijk scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Sweden"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Swedish music scholarship",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q10459775",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10459775"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10048,
+    "name": "Jenny Lind scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q10539936",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10539936"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10049,
+    "name": "Maria Bonnier Dahlins stipendium",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Sweden"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q10577177",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10577177"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10050,
+    "name": "Rubus Arcticus",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Sweden"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Annual cultural grant awarded by the County Council of Norrbotten County in Sweden",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q10657581",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10657581"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10051,
+    "name": "Sankei Scholarship",
+    "provider": "Fuji Television",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q11305542",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q11305542"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10052,
+    "name": "Freeman Asian Scholarship Program",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://www.wesleyan.edu/admission/freeman/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q11333869"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10053,
+    "name": "gakumonryō",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q11448142",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q11448142"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10054,
+    "name": "The Kastuś Kalinoŭski Scholarship Programme",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship program",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q11827538",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q11827538"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10055,
+    "name": "Fartein Valen Prize",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Norwegian music award",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q11968550",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q11968550"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10056,
+    "name": "W. Towyn Roberts Scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Wales"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q13132706",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q13132706"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10057,
+    "name": "Harry S. Truman Scholarship",
+    "provider": "Harry S. Truman Scholarship Foundation",
+    "type": "Foundation",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "American graduate fellowship",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q15138139",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15138139"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10058,
+    "name": "DRA scholarship",
+    "provider": "German Broadcasting Archive",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship of the German Broadcasting Archive",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q15148237",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15148237"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10059,
+    "name": "Sixten Jernberg Scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Sweden"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Swedish cross-country skiing award",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q16271115",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16271115"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10060,
+    "name": "Riho Päts scholarship in music education",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Estonia"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Music education award in Estonia Established 2002.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q16412354",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16412354"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10061,
+    "name": "Schwarzman Scholars",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "China"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Postgraduate award program for students to study at Tsinghua University in China Established 2013.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.schwarzmanscholars.org/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q17152830"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10062,
+    "name": "Focillon Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q17175174",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q17175174"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10063,
+    "name": "Léonie Sonnings Musikstipendium",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q18452024",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18452024"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10064,
+    "name": "Feodor Lynen scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q19508729",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19508729"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10528,
+    "name": "Yenching Scholars",
+    "provider": "Yenching Academy of Peking University",
+    "type": "University",
+    "scope": "International",
+    "hostCountries": [
+      "China"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata. Established 2014.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q19841086",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19841086"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10065,
+    "name": "Fredrik Roos Scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Sweden"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Swedish visual arts and early career award for artists aged 35 or under (2011–) Established 2011.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q19978522",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19978522"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10066,
+    "name": "Mendelssohn Scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship in the United Kingdom",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q20010780",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20010780"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10067,
+    "name": "Preis der Charlotten-Stiftung für Philologie",
+    "provider": "Royal Prussian Academy of Sciences",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Grant in the humanities, awarded by the Prussian Academy of Sciences Established 1874.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q20898907",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20898907"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10068,
+    "name": "resident at the Villa Medici",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "France",
+      "Italy"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Competitive scholarship offered yearly to French-speaking artists for a 3-year endowment",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.villamedici.it/fr/anciens-pensionnaires/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20962313"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10069,
+    "name": "Catherine Helen Spence Memorial Scholarships",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Australia"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "South Australian merit-based grants for overseas study in sociology Established 1912.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q24962458",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24962458"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10070,
+    "name": "Yuri Lotman scholarship",
+    "provider": "Yuri Lotman Foundation",
+    "type": "Foundation",
+    "scope": "International",
+    "hostCountries": [
+      "Estonia"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship for graduate students in semiotics and Slavic philology, issued by the Yuri Lotman Foundation Established 2001.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q25499428",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25499428",
+      "https://www.wikidata.org/wiki/Q25521617"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10071,
+    "name": "Katzir Fellowships",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Israel"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata. Established 1991.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.rashi.org.il/katzir-scholarships-program?gclid=Cj0KCQjwirz3BRD_ARIsAImf7LPbAE5DZKZ4q5Nw2xLRcdMIcs2VLhSTLgT_WxdDCJMAOIywbHt1jZsaAgkPEALw_wcB",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27076869"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10072,
+    "name": "Heinz Nixdorf Programm",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q27478413",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27478413"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10073,
+    "name": "Slam Dunk Scholarship",
+    "provider": "Shueisha",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://slamdunk-sc.shueisha.co.jp/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28693075"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10074,
+    "name": "Tromsø municipality's art scholarship",
+    "provider": "Tromsø Municipality",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Norway"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Norwegian scholarship Established 1988.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q28719186",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28719186"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10075,
+    "name": "K W Gullers grant",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Sweden"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Swedish photo prize",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q28927353",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28927353"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10076,
+    "name": "Bourse de l’Académie",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q29169737",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q29169737"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10077,
+    "name": "Vietnam Education Foundation",
+    "provider": "Not specified",
     "type": "Other",
     "scope": "International",
     "hostCountries": [
@@ -5139,20 +6941,110 @@ const SCHOLARSHIPS = [
     "specialEligibility": "",
     "requires": null,
     "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
+    "description": "Independent U.S. federal government agency Established 2000.",
     "documents": [],
     "process": "See the official page for how to apply.",
-    "officialUrl": "http://www.nationalhumanservices.org/index.php?option=com_content&view=article&id=52",
+    "officialUrl": "https://home.vef.gov/",
     "sources": [
-      "https://www.wikidata.org/wiki/Q55379474"
+      "https://www.wikidata.org/wiki/Q29364525"
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
-    "id": 10086,
-    "name": "Stadtschreiberstipendium",
+    "id": 10078,
+    "name": "Hubert H. Humphrey Fellowship",
+    "provider": "United States Department of State",
+    "type": "Government",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata. Established 1978.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.humphreyfellowship.org/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q30589345"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10079,
+    "name": "Ela ja sära",
+    "provider": "Cultural Endowment of Estonia",
+    "type": "Foundation",
+    "scope": "International",
+    "hostCountries": [
+      "Estonia"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship for creative work by Cultural Endowment of Estonia Established 2000.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q31273884",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q31273884"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10080,
+    "name": "Astrid Lindgren's World Scholarship",
     "provider": "Not specified",
     "type": "Other",
     "scope": "International",
@@ -5184,20 +7076,65 @@ const SCHOLARSHIPS = [
     "specialEligibility": "",
     "requires": null,
     "gender": "All",
-    "description": "Scholarship, part of Ingeborg Bachmann Prize",
+    "description": "Scholarship founded in 1987 Established 1987.",
     "documents": [],
     "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q55429862",
+    "officialUrl": "https://astridlindgrensnas.se/salikon-stipendiet/",
     "sources": [
-      "https://www.wikidata.org/wiki/Q55429862"
+      "https://www.wikidata.org/wiki/Q31884881"
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
-    "id": 10087,
-    "name": "Statira Biggs Scholarship",
+    "id": 10081,
+    "name": "Open Science Fellows Program",
+    "provider": "Stifterverband für die Deutsche Wissenschaft",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Joint project of Wikimedia Deutschland, the Stifterverband, and the Volkswagen Foundation",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://www.fellowsfreieswissen.de",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q42092479"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10508,
+    "name": "Dame Nellie Melba Scholarship",
     "provider": "Not specified",
     "type": "Other",
     "scope": "International",
@@ -5229,16 +7166,106 @@ const SCHOLARSHIPS = [
     "specialEligibility": "",
     "requires": null,
     "gender": "All",
-    "description": "Scholarship at the University of Washington for students from China, Japan, or Korea",
+    "description": "Scholarships awarded by or in the name of Nellie Melba",
     "documents": [],
     "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q56271766",
+    "officialUrl": "https://www.wikidata.org/wiki/Q113504973",
     "sources": [
-      "https://www.wikidata.org/wiki/Q56271766"
+      "https://www.wikidata.org/wiki/Q113504973"
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10126,
+    "name": "Shirtcliffe Fellowship",
+    "provider": "Universities New Zealand",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "New Zealand"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "New Zealand award for doctoral study in New Zealand or another Commonwealth country Established 1935.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q115395883",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q115395883"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10044,
+    "name": "Sir George Elliot Scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "New Zealand"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "New Zealand scholarship Established 1999.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.elliottrust.org.nz/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q115683866"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10088,
@@ -5283,7 +7310,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10089,
@@ -5328,7 +7355,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10090,
@@ -5373,7 +7400,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10091,
@@ -5418,7 +7445,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10092,
@@ -5463,7 +7490,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10093,
@@ -5508,7 +7535,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10094,
@@ -5553,7 +7580,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10095,
@@ -5598,7 +7625,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10096,
@@ -5643,7 +7670,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10097,
@@ -5688,7 +7715,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10098,
@@ -5733,7 +7760,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10099,
@@ -5778,7 +7805,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10100,
@@ -5823,7 +7850,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10101,
@@ -5870,7 +7897,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10102,
@@ -5915,7 +7942,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10539,
@@ -5960,7 +7987,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10103,
@@ -6005,7 +8032,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10104,
@@ -6050,7 +8077,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10105,
@@ -6095,7 +8122,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10106,
@@ -6140,7 +8167,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10107,
@@ -6185,7 +8212,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10108,
@@ -6230,7 +8257,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10109,
@@ -6275,7 +8302,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10110,
@@ -6320,7 +8347,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10111,
@@ -6365,7 +8392,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10112,
@@ -6410,7 +8437,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10113,
@@ -6455,7 +8482,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10114,
@@ -6500,7 +8527,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10115,
@@ -6545,7 +8572,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10116,
@@ -6590,7 +8617,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10117,
@@ -6635,7 +8662,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10118,
@@ -6680,7 +8707,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10119,
@@ -6725,7 +8752,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10120,
@@ -6770,7 +8797,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10121,
@@ -6815,7 +8842,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10122,
@@ -6860,7 +8887,52 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10123,
+    "name": "Chinese Government Scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "China"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q112085410",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q112085410"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10124,
@@ -6905,7 +8977,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10125,
@@ -6950,2304 +9022,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10508,
-    "name": "Dame Nellie Melba Scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarships awarded by or in the name of Nellie Melba",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q113504973",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q113504973"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10126,
-    "name": "Shirtcliffe Fellowship",
-    "provider": "Universities New Zealand",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "New Zealand"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "New Zealand award for doctoral study in New Zealand or another Commonwealth country Established 1935.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q115395883",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q115395883"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10044,
-    "name": "Sir George Elliot Scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "New Zealand"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "New Zealand scholarship Established 1999.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.elliottrust.org.nz/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q115683866"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10426,
-    "name": "Thomas J. Watson Fellowship",
-    "provider": "Thomas J. Watson Foundation",
-    "type": "Foundation",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship stipend for fourth-year undergraduate overseas study",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q7791165",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7791165"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10449,
-    "name": "Vanier Canada Graduate Scholarships",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Canada"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "International Postgraduate Award",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://vanier.gc.ca/en/home-accueil.html",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7914897"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10450,
-    "name": "Vinerian Scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United Kingdom"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship awarded by the University of Oxford",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q7932458",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7932458"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10040,
-    "name": "Scholarship of the Minister of Science and Higher Education for academic performance",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q9347583",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q9347583"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10041,
-    "name": "National Program for Access to Technical Education and Employment",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Brazil"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Brazilian government programme",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q10354328",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q10354328"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10042,
-    "name": "Programa Universidade para Todos",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Brazil"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship grants given by the Brazilian government based on ENEM score Established 2004.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://prouniportal.mec.gov.br/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q10354358"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10043,
-    "name": "1 km Film Award",
-    "provider": "Git Scheynius",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Sweden"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q10397186",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q10397186"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10451,
-    "name": "Albin Hagström Memorial Award",
-    "provider": "Royal Swedish Academy of Music",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Sweden"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata. Established 1997.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q10404350",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q10404350"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10452,
-    "name": "Asa Kitok Award",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q10419080",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q10419080"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10046,
-    "name": "Astrid Lindgrens Stiftelse Solkattens stipend",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Sweden"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata. Established 2001.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q10420925",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q10420925"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10047,
-    "name": "Cornelis Vreeswijk scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Sweden"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Swedish music scholarship",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q10459775",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q10459775"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10048,
-    "name": "Jenny Lind scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q10539936",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q10539936"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10049,
-    "name": "Maria Bonnier Dahlins stipendium",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Sweden"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q10577177",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q10577177"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10050,
-    "name": "Rubus Arcticus",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Sweden"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Annual cultural grant awarded by the County Council of Norrbotten County in Sweden",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q10657581",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q10657581"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10051,
-    "name": "Sankei Scholarship",
-    "provider": "Fuji Television",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q11305542",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q11305542"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10052,
-    "name": "Freeman Asian Scholarship Program",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://www.wesleyan.edu/admission/freeman/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q11333869"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10053,
-    "name": "gakumonryō",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q11448142",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q11448142"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10054,
-    "name": "The Kastuś Kalinoŭski Scholarship Programme",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship program",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q11827538",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q11827538"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10055,
-    "name": "Fartein Valen Prize",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Norwegian music award",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q11968550",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q11968550"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10056,
-    "name": "W. Towyn Roberts Scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Wales"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q13132706",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q13132706"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10057,
-    "name": "Harry S. Truman Scholarship",
-    "provider": "Harry S. Truman Scholarship Foundation",
-    "type": "Foundation",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "American graduate fellowship",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q15138139",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q15138139"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10058,
-    "name": "DRA scholarship",
-    "provider": "German Broadcasting Archive",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship of the German Broadcasting Archive",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q15148237",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q15148237"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10059,
-    "name": "Sixten Jernberg Scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Sweden"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Swedish cross-country skiing award",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q16271115",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q16271115"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10060,
-    "name": "Riho Päts scholarship in music education",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Estonia"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Music education award in Estonia Established 2002.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q16412354",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q16412354"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10061,
-    "name": "Schwarzman Scholars",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "China"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Postgraduate award program for students to study at Tsinghua University in China Established 2013.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.schwarzmanscholars.org/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q17152830"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10062,
-    "name": "Focillon Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q17175174",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q17175174"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10063,
-    "name": "Léonie Sonnings Musikstipendium",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q18452024",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q18452024"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10064,
-    "name": "Feodor Lynen scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q19508729",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q19508729"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10528,
-    "name": "Yenching Scholars",
-    "provider": "Yenching Academy of Peking University",
-    "type": "University",
-    "scope": "International",
-    "hostCountries": [
-      "China"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata. Established 2014.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q19841086",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q19841086"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10065,
-    "name": "Fredrik Roos Scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Sweden"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Swedish visual arts and early career award for artists aged 35 or under (2011–) Established 2011.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q19978522",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q19978522"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10066,
-    "name": "Mendelssohn Scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship in the United Kingdom",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q20010780",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q20010780"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10067,
-    "name": "Preis der Charlotten-Stiftung für Philologie",
-    "provider": "Royal Prussian Academy of Sciences",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Grant in the humanities, awarded by the Prussian Academy of Sciences Established 1874.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q20898907",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q20898907"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10068,
-    "name": "resident at the Villa Medici",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "France",
-      "Italy"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Competitive scholarship offered yearly to French-speaking artists for a 3-year endowment",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.villamedici.it/fr/anciens-pensionnaires/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q20962313"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10069,
-    "name": "Catherine Helen Spence Memorial Scholarships",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Australia"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "South Australian merit-based grants for overseas study in sociology Established 1912.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q24962458",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q24962458"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10070,
-    "name": "Yuri Lotman scholarship",
-    "provider": "Yuri Lotman Foundation",
-    "type": "Foundation",
-    "scope": "International",
-    "hostCountries": [
-      "Estonia"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship for graduate students in semiotics and Slavic philology, issued by the Yuri Lotman Foundation Established 2001.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q25499428",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q25499428",
-      "https://www.wikidata.org/wiki/Q25521617"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10071,
-    "name": "Katzir Fellowships",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Israel"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata. Established 1991.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.rashi.org.il/katzir-scholarships-program?gclid=Cj0KCQjwirz3BRD_ARIsAImf7LPbAE5DZKZ4q5Nw2xLRcdMIcs2VLhSTLgT_WxdDCJMAOIywbHt1jZsaAgkPEALw_wcB",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q27076869"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10072,
-    "name": "Heinz Nixdorf Programm",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q27478413",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q27478413"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10073,
-    "name": "Slam Dunk Scholarship",
-    "provider": "Shueisha",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://slamdunk-sc.shueisha.co.jp/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q28693075"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10074,
-    "name": "Tromsø municipality's art scholarship",
-    "provider": "Tromsø Municipality",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Norway"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Norwegian scholarship Established 1988.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q28719186",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q28719186"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10075,
-    "name": "K W Gullers grant",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Sweden"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Swedish photo prize",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q28927353",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q28927353"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10076,
-    "name": "Bourse de l’Académie",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q29169737",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q29169737"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10077,
-    "name": "Vietnam Education Foundation",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Independent U.S. federal government agency Established 2000.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://home.vef.gov/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q29364525"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10078,
-    "name": "Hubert H. Humphrey Fellowship",
-    "provider": "United States Department of State",
-    "type": "Government",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata. Established 1978.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.humphreyfellowship.org/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q30589345"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10079,
-    "name": "Ela ja sära",
-    "provider": "Cultural Endowment of Estonia",
-    "type": "Foundation",
-    "scope": "International",
-    "hostCountries": [
-      "Estonia"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship for creative work by Cultural Endowment of Estonia Established 2000.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q31273884",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q31273884"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10080,
-    "name": "Astrid Lindgren's World Scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship founded in 1987 Established 1987.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://astridlindgrensnas.se/salikon-stipendiet/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q31884881"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10081,
-    "name": "Open Science Fellows Program",
-    "provider": "Stifterverband für die Deutsche Wissenschaft",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Joint project of Wikimedia Deutschland, the Stifterverband, and the Volkswagen Foundation",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://www.fellowsfreieswissen.de",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q42092479"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10082,
-    "name": "Novos Valores",
-    "provider": "Diputación Provincial de Pontevedra",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Spain"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Galician artistic contest Established 1982.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.depo.gal/novos-valores",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q49135316"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10083,
-    "name": "Sixten Gemzéus stora musikstipendium",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Sweden"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Swedish music scholarship Established 2017.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q53542391",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q53542391"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10045,
@@ -9292,7 +9067,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10127,
@@ -9337,7 +9112,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10128,
@@ -9382,7 +9157,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10129,
@@ -9427,7 +9202,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10132,
@@ -9472,7 +9247,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10133,
@@ -9517,7 +9292,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10188,
@@ -9562,7 +9337,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10189,
@@ -9607,7 +9382,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10190,
@@ -9652,7 +9427,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10191,
@@ -9697,7 +9472,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10192,
@@ -9742,7 +9517,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10193,
@@ -9787,7 +9562,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10194,
@@ -9832,7 +9607,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10195,
@@ -9877,7 +9652,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10196,
@@ -9922,7 +9697,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10197,
@@ -9967,7 +9742,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10198,
@@ -10012,7 +9787,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10199,
@@ -10057,7 +9832,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10200,
@@ -10102,7 +9877,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10201,
@@ -10147,7 +9922,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10473,
@@ -10192,7 +9967,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10474,
@@ -10237,7 +10012,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10134,
@@ -10282,7 +10057,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10135,
@@ -10327,7 +10102,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10136,
@@ -10372,7 +10147,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10137,
@@ -10417,7 +10192,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10138,
@@ -10462,7 +10237,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10139,
@@ -10507,7 +10282,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10140,
@@ -10552,7 +10327,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10141,
@@ -10597,7 +10372,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10142,
@@ -10642,7 +10417,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10143,
@@ -10687,7 +10462,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10144,
@@ -10732,7 +10507,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10537,
@@ -10777,7 +10552,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10145,
@@ -10822,7 +10597,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10146,
@@ -10867,7 +10642,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10147,
@@ -10912,7 +10687,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10148,
@@ -10957,7 +10732,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10149,
@@ -11002,7 +10777,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10150,
@@ -11047,7 +10822,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10151,
@@ -11092,7 +10867,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10152,
@@ -11137,7 +10912,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10153,
@@ -11182,7 +10957,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10154,
@@ -11227,7 +11002,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10155,
@@ -11272,7 +11047,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10156,
@@ -11317,7 +11092,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10157,
@@ -11362,7 +11137,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10158,
@@ -11407,7 +11182,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10159,
@@ -11452,7 +11227,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10160,
@@ -11497,7 +11272,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10161,
@@ -11542,7 +11317,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10162,
@@ -11587,7 +11362,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10163,
@@ -11632,7 +11407,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10164,
@@ -11677,7 +11452,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10165,
@@ -11722,7 +11497,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10166,
@@ -11767,7 +11542,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10167,
@@ -11812,7 +11587,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10168,
@@ -11857,7 +11632,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10169,
@@ -11902,7 +11677,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10170,
@@ -11947,7 +11722,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10171,
@@ -11992,7 +11767,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10172,
@@ -12037,7 +11812,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10173,
@@ -12082,7 +11857,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10174,
@@ -12127,7 +11902,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10175,
@@ -12172,7 +11947,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10176,
@@ -12217,7 +11992,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10218,
@@ -12262,7 +12037,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10219,
@@ -12307,7 +12082,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10220,
@@ -12352,7 +12127,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10221,
@@ -12397,7 +12172,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10222,
@@ -12442,7 +12217,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10223,
@@ -12487,7 +12262,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10224,
@@ -12532,7 +12307,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10225,
@@ -12577,7 +12352,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10226,
@@ -12622,7 +12397,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10227,
@@ -12667,7 +12442,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10228,
@@ -12712,7 +12487,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10229,
@@ -12757,7 +12532,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10230,
@@ -12802,7 +12577,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10231,
@@ -12847,7 +12622,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10232,
@@ -12892,7 +12667,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10233,
@@ -12937,7 +12712,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10234,
@@ -12982,7 +12757,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10235,
@@ -13027,7 +12802,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10236,
@@ -13072,7 +12847,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10237,
@@ -13117,7 +12892,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10238,
@@ -13162,7 +12937,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10239,
@@ -13207,7 +12982,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10240,
@@ -13252,7 +13027,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10241,
@@ -13297,7 +13072,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10242,
@@ -13342,7 +13117,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10243,
@@ -13387,7 +13162,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10244,
@@ -13432,7 +13207,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10245,
@@ -13477,7 +13252,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10246,
@@ -13522,7 +13297,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10247,
@@ -13567,7 +13342,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10248,
@@ -13612,7 +13387,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10249,
@@ -13657,7 +13432,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10250,
@@ -13702,7 +13477,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10251,
@@ -13747,7 +13522,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10252,
@@ -13792,7 +13567,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10253,
@@ -13837,7 +13612,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10254,
@@ -13882,7 +13657,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10255,
@@ -13927,7 +13702,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10256,
@@ -13972,7 +13747,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10257,
@@ -14017,7 +13792,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10258,
@@ -14062,7 +13837,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10259,
@@ -14107,7 +13882,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10260,
@@ -14153,7 +13928,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10261,
@@ -14198,7 +13973,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10262,
@@ -14243,7 +14018,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10263,
@@ -14289,7 +14064,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10264,
@@ -14334,7 +14109,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10265,
@@ -14379,7 +14154,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10266,
@@ -14424,7 +14199,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10267,
@@ -14469,7 +14244,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10268,
@@ -14514,7 +14289,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10269,
@@ -14559,7 +14334,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10270,
@@ -14604,7 +14379,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10271,
@@ -14649,7 +14424,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10272,
@@ -14694,7 +14469,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10273,
@@ -14739,7 +14514,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10274,
@@ -14784,7 +14559,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10275,
@@ -14829,7 +14604,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10276,
@@ -14874,7 +14649,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10277,
@@ -14919,7 +14694,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10278,
@@ -14964,7 +14739,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10279,
@@ -15009,7 +14784,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10280,
@@ -15054,7 +14829,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10281,
@@ -15099,7 +14874,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10282,
@@ -15144,7 +14919,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10283,
@@ -15189,7 +14964,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10284,
@@ -15234,7 +15009,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10285,
@@ -15279,7 +15054,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10286,
@@ -15324,7 +15099,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10287,
@@ -15369,7 +15144,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10288,
@@ -15414,7 +15189,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10503,
@@ -15459,7 +15234,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10504,
@@ -15504,7 +15279,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10289,
@@ -15549,7 +15324,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10290,
@@ -15594,7 +15369,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10291,
@@ -15639,7 +15414,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10292,
@@ -15684,7 +15459,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10293,
@@ -15729,7 +15504,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10294,
@@ -15774,7 +15549,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10295,
@@ -15819,7 +15594,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10296,
@@ -15864,7 +15639,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10297,
@@ -15909,7 +15684,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10298,
@@ -15954,7 +15729,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10299,
@@ -15999,7 +15774,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10300,
@@ -16044,7 +15819,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10301,
@@ -16089,7 +15864,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10302,
@@ -16134,7 +15909,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10303,
@@ -16179,7 +15954,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10304,
@@ -16224,7 +15999,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10305,
@@ -16269,7 +16044,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10306,
@@ -16314,7 +16089,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10307,
@@ -16359,7 +16134,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10308,
@@ -16404,7 +16179,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10309,
@@ -16449,2527 +16224,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10381,
-    "name": "Agnes Hoppin Memorial Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Fellowship for women students at the American School Established 1898.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q394545",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q394545"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10382,
-    "name": "Sangeet Natak Akademi Fellowship",
-    "provider": "Sangeet Natak Akademi",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Indian honor for the performing arts Established 1954.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://sangeetnatak.gov.in",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q632094"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10130,
-    "name": "Graz resident writer",
-    "provider": "Graz",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Austria"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Austrian literary prize for writers from Europe (1988-) Established 1988.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q638467",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q638467"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10517,
-    "name": "Charlotte Köhler Stipendium",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Netherlands"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Literary award Established 1987.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.stichtingauteursprijzen.nl/charlotte-kohler-prijs-en-stipendium/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q1067248"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10131,
-    "name": "Móricz Zsigmond Grant",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Hungary"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Award Established 1973.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q1213278",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q1213278"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10383,
-    "name": "Guggenheim Fellowship",
-    "provider": "John Simon Guggenheim Memorial Foundation",
-    "type": "Foundation",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Grant in the arts, awarded annually Established 1925.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.gf.org/program",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q1316544"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10384,
-    "name": "White House Fellows",
-    "provider": "Lyndon B. Johnson",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Staff of the U.S. president Established 1964.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q1325730",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q1325730"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10385,
-    "name": "Sylt resident writer",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Germany"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "German scholarship for writers (2000-2018) Established 2000.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q1664495",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q1664495"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10386,
-    "name": "Miller Research Fellows",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata. Established 1960.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q1935483",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q1935483"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10387,
-    "name": "National Heritage Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "American folk arts award Established 1982.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.arts.gov/honors/heritage",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q1967283"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10388,
-    "name": "Robert Burns Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "New Zealand"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Literary award in New Zealand Established 1958.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q2156656",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q2156656"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10389,
-    "name": "Intel Fellow",
-    "provider": "Intel",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q4041451",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q4041451"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10390,
-    "name": "Yale World Fellows",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "International fellowship program at Yale University Established 2002.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://worldfellows.yale.edu",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q4127363"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10391,
-    "name": "Sigmund Skard Fellowship",
-    "provider": "Det Norske Samlaget",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Norway"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Grant by Norvegian publishing house Det Norske Samlaget",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q4586472",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q4586472"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10392,
-    "name": "Nieman Fellowship",
-    "provider": "Harvard University",
-    "type": "University",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Fellowship for journalism at Harvard University Established 1938.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://nieman.harvard.edu/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q4707545"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10393,
-    "name": "Alicia Patterson Fellowship",
-    "provider": "Alicia Patterson Foundation",
-    "type": "Foundation",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Grant awarded by the Alicia Patterson Foundation Established 1966.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q4726290",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q4726290"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10394,
-    "name": "Bannerman Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Fellowship program",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q4856956",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q4856956"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10395,
-    "name": "Berlin Prize",
-    "provider": "American Academy in Berlin",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Germany"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Academic fellowship award Established 1998.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.americanacademy.de/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q4892456"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10396,
-    "name": "Commonwealth Scholarship and Fellowship Plan",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United Kingdom"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "An international programme which offers scholarships and fellowships to citizens of other Commonwealth countries",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q5153851",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q5153851"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10397,
-    "name": "Eisenhower Fellowships",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Organization Established 1953.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://efworld.org/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q5349914"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10398,
-    "name": "Federation Fellowship",
-    "provider": "Australian Research Council",
-    "type": "Government",
-    "scope": "International",
-    "hostCountries": [
-      "Australia"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata. Established 2001.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q5440730",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q5440730"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10399,
-    "name": "Frances Hodgkins Fellowship",
-    "provider": "University of Otago",
-    "type": "University",
-    "scope": "International",
-    "hostCountries": [
-      "New Zealand"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "New Zealand arts residency Established 1962.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q5478718",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q5478718"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10400,
-    "name": "Harkness Fellowship",
-    "provider": "Commonwealth Fund",
-    "type": "Foundation",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Research fellowship awarded by the Commonwealth Fund",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q5658217",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q5658217"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10401,
-    "name": "Harry Oppenheimer Fellowship Award",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "South Africa"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata. Established 2001.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q5671387",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q5671387"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10402,
-    "name": "Herbert Scoville Jr. Peace Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Nonprofit organization in United States of America Established 1987.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://scoville.org/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q5735546"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10403,
-    "name": "Jacob K. Javits Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Defunct academic support programme",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q6118826",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q6118826"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10404,
-    "name": "Jeannette K. Watson Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Undergraduate three-year internship grant Established 1999.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q6172286",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q6172286"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10405,
-    "name": "John S. Knight Fellowships for Professional Journalists",
-    "provider": "Knight Foundation",
-    "type": "Foundation",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Fellowship for journalism at Stanford University Established 1966.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://jsk.stanford.edu",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q6256309"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10406,
-    "name": "José Rizal's Global Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Philippines"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Ideas of the Philippine national hero",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q6293870",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q6293870"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10407,
-    "name": "Knight-Wallace Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Journalism organization Established 1973.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://www.mjfellows.org",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q6422182"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10408,
-    "name": "Knight Science Journalism Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Journalism fellowship program at MIT",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q6422280",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q6422280"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10409,
-    "name": "Lady Davis Fellowship Award",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Research grant awarded",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q6470064",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q6470064"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10410,
-    "name": "Mozart Fellowship",
-    "provider": "University of Otago",
-    "type": "University",
-    "scope": "International",
-    "hostCountries": [
-      "New Zealand"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Musical residency in New Zealand university",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q6927894",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q6927894"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10411,
-    "name": "National Space Grant College and Fellowship Program",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "American institions of space research Established 1988.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q6978618",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q6978618"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10412,
-    "name": "National Teaching Fellowship",
-    "provider": "Advance HE",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United Kingdom"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "British award for excellence in teaching in higher education",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q6978850",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q6978850"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10413,
-    "name": "Katherine Mansfield Menton Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "New Zealand literary award Established 1970.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q7015588",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7015588"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10414,
-    "name": "Newton International Fellowship",
-    "provider": "Royal Society of London",
-    "type": "Foundation",
-    "scope": "International",
-    "hostCountries": [
-      "United Kingdom"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Postdoctoral research fellowship in the UK for a non-UK scientist",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://royalsociety.org/grants-schemes-awards/grants/newton-international/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7020266"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10415,
-    "name": "Pew Fellowship in the Arts",
-    "provider": "Pew Center for Arts & Heritage",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata. Established 1991.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q7179538",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7179538"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10416,
-    "name": "Presidential Innovation Fellows",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "US fellowship program Established 2012.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://presidentialinnovationfellows.gov/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7241444"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10417,
-    "name": "Robert Bosch Foundation Fellowship Program",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Program to promote German-US ties Established 1984.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q7342225",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7342225"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10418,
-    "name": "Royal Society Wolfson Fellowship",
-    "provider": "Royal Society of London",
-    "type": "Foundation",
-    "scope": "International",
-    "hostCountries": [
-      "United Kingdom"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Award and fellowship",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://royalsociety.org/grants-schemes-awards/grants/royal-society-wolfson-fellowship/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7374839"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10419,
-    "name": "Sloan Fellowship",
-    "provider": "Alfred P. Sloan Foundation",
-    "type": "Foundation",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Award Established 1955.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://www.sloan.org/sloan-research-fellowships/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7541057"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10420,
-    "name": "Stegner Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Creative writing program at Stanford University",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://creativewriting.stanford.edu/about-the-fellowship",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7606694"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10421,
-    "name": "Summer Undergraduate Research Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Summer immersion experience",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q7637468",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7637468"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10422,
-    "name": "Sàr Ghaidheal Fellowships",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Annual award",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q7665197",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7665197"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10423,
-    "name": "The Albert Schweitzer Fellowship",
-    "provider": "Helene Bresslau",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Non-profit organization in the USA Established 1940.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://www.schweitzerfellowship.org/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7713009"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10424,
-    "name": "Thiel Fellowship",
-    "provider": "Peter Thiel",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship founded by Peter Thiel Established 2010.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://www.thielfellowship.org",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7783986"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10425,
-    "name": "Thomas A. Scott Fellowship in Hygiene",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q7786907",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7786907"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10427,
-    "name": "Thomas R. Pickering Foreign Affairs Fellowship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "United States"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "American graduate school fellowship program Established 1992.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q7793372",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7793372"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10428,
-    "name": "Turner Tomorrow Fellowship Award",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "American literary prize",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q7855965",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q7855965"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10429,
-    "name": "William Hodges Fellowship",
-    "provider": "Southern Institute of Technology",
-    "type": "University",
-    "scope": "International",
-    "hostCountries": [
-      "New Zealand"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Artist in residence programme in Southland, New Zealand Established 1996.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q8012375",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q8012375"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10430,
-    "name": "Witter Bynner Fellowship",
-    "provider": "United States Poet Laureate",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Poetry fellowship",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "http://www.loc.gov/poetry/prize-fellow/bynner.html",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q8028578"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10431,
-    "name": "Bjornson scholarship",
-    "provider": "Not specified",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q11961484",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q11961484"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10432,
-    "name": "European Programme for Intervention Epidemiology Training",
-    "provider": "European Centre for Disease Prevention and Control",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Clinical surveillance program",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q12877395",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q12877395"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10433,
-    "name": "Susan Miller Fellowship",
-    "provider": "Berkeley Center for New Media",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Scholarship listed on Wikidata.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q15629591",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q15629591"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
-  },
-  {
-    "id": 10434,
-    "name": "Outreachy",
-    "provider": "Bloomberg L.P.",
-    "type": "Other",
-    "scope": "International",
-    "hostCountries": [
-      "Not specified"
-    ],
-    "currency": "INR",
-    "amountOriginal": null,
-    "amount": null,
-    "amountNote": "Not provided by this data source - see the official page",
-    "amountPeriod": "Annual",
-    "awards": null,
-    "deadline": null,
-    "deadlineNote": "Not provided by this data source",
-    "educationLevel": [],
-    "fields": [
-      "All Fields"
-    ],
-    "states": [
-      "All India"
-    ],
-    "nationalities": [
-      "Any country"
-    ],
-    "maxIncome": null,
-    "minimumPercentage": null,
-    "category": "Other",
-    "socialCategories": [],
-    "specialEligibility": "",
-    "requires": null,
-    "gender": "All",
-    "description": "Open source software internship program for marginalized people in IT industry Established 2006.",
-    "documents": [],
-    "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.outreachy.org/",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q15894890"
-    ],
-    "lastVerified": null,
-    "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10541,
@@ -19014,7 +16269,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10435,
@@ -19059,7 +16314,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10436,
@@ -19104,7 +16359,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10437,
@@ -19149,7 +16404,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10202,
@@ -19194,7 +16449,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10203,
@@ -19239,7 +16494,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10204,
@@ -19284,7 +16539,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10205,
@@ -19329,7 +16584,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10206,
@@ -19374,7 +16629,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10207,
@@ -19419,7 +16674,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10208,
@@ -19464,7 +16719,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10209,
@@ -19509,7 +16764,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10210,
@@ -19554,7 +16809,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10211,
@@ -19599,7 +16854,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10212,
@@ -19644,7 +16899,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10213,
@@ -19689,7 +16944,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10214,
@@ -19734,7 +16989,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10215,
@@ -19779,7 +17034,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10216,
@@ -19824,7 +17079,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10217,
@@ -19869,7 +17124,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10314,
@@ -19914,7 +17169,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10315,
@@ -19959,7 +17214,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10316,
@@ -20004,7 +17259,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10317,
@@ -20049,7 +17304,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10318,
@@ -20094,7 +17349,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10319,
@@ -20139,7 +17394,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10320,
@@ -20184,7 +17439,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10321,
@@ -20229,7 +17484,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10322,
@@ -20274,7 +17529,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10323,
@@ -20319,7 +17574,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10324,
@@ -20364,7 +17619,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10325,
@@ -20409,7 +17664,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10326,
@@ -20454,7 +17709,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10327,
@@ -20499,7 +17754,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10328,
@@ -20544,7 +17799,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10329,
@@ -20589,7 +17844,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10330,
@@ -20634,7 +17889,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10331,
@@ -20679,7 +17934,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10332,
@@ -20724,7 +17979,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10333,
@@ -20769,7 +18024,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10334,
@@ -20814,7 +18069,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10335,
@@ -20859,7 +18114,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10336,
@@ -20904,7 +18159,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10337,
@@ -20949,7 +18204,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10338,
@@ -20994,7 +18249,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10339,
@@ -21039,7 +18294,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10340,
@@ -21084,7 +18339,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10341,
@@ -21129,7 +18384,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10342,
@@ -21174,7 +18429,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10343,
@@ -21219,7 +18474,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10344,
@@ -21264,7 +18519,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10345,
@@ -21309,7 +18564,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10346,
@@ -21354,7 +18609,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10347,
@@ -21399,7 +18654,2527 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10381,
+    "name": "Agnes Hoppin Memorial Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Fellowship for women students at the American School Established 1898.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q394545",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q394545"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10382,
+    "name": "Sangeet Natak Akademi Fellowship",
+    "provider": "Sangeet Natak Akademi",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Indian honor for the performing arts Established 1954.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://sangeetnatak.gov.in",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q632094"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10130,
+    "name": "Graz resident writer",
+    "provider": "Graz",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Austria"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Austrian literary prize for writers from Europe (1988-) Established 1988.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q638467",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q638467"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10517,
+    "name": "Charlotte Köhler Stipendium",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Netherlands"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Literary award Established 1987.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.stichtingauteursprijzen.nl/charlotte-kohler-prijs-en-stipendium/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1067248"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10131,
+    "name": "Móricz Zsigmond Grant",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Hungary"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Award Established 1973.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q1213278",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1213278"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10383,
+    "name": "Guggenheim Fellowship",
+    "provider": "John Simon Guggenheim Memorial Foundation",
+    "type": "Foundation",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Grant in the arts, awarded annually Established 1925.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.gf.org/program",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1316544"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10384,
+    "name": "White House Fellows",
+    "provider": "Lyndon B. Johnson",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Staff of the U.S. president Established 1964.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q1325730",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1325730"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10385,
+    "name": "Sylt resident writer",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Germany"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "German scholarship for writers (2000-2018) Established 2000.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q1664495",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1664495"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10386,
+    "name": "Miller Research Fellows",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata. Established 1960.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q1935483",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1935483"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10387,
+    "name": "National Heritage Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "American folk arts award Established 1982.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.arts.gov/honors/heritage",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1967283"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10388,
+    "name": "Robert Burns Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "New Zealand"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Literary award in New Zealand Established 1958.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q2156656",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2156656"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10389,
+    "name": "Intel Fellow",
+    "provider": "Intel",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q4041451",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4041451"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10390,
+    "name": "Yale World Fellows",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "International fellowship program at Yale University Established 2002.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://worldfellows.yale.edu",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4127363"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10391,
+    "name": "Sigmund Skard Fellowship",
+    "provider": "Det Norske Samlaget",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Norway"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Grant by Norvegian publishing house Det Norske Samlaget",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q4586472",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4586472"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10392,
+    "name": "Nieman Fellowship",
+    "provider": "Harvard University",
+    "type": "University",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Fellowship for journalism at Harvard University Established 1938.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://nieman.harvard.edu/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4707545"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10393,
+    "name": "Alicia Patterson Fellowship",
+    "provider": "Alicia Patterson Foundation",
+    "type": "Foundation",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Grant awarded by the Alicia Patterson Foundation Established 1966.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q4726290",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4726290"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10394,
+    "name": "Bannerman Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Fellowship program",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q4856956",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4856956"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10395,
+    "name": "Berlin Prize",
+    "provider": "American Academy in Berlin",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Germany"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Academic fellowship award Established 1998.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.americanacademy.de/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4892456"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10396,
+    "name": "Commonwealth Scholarship and Fellowship Plan",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United Kingdom"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "An international programme which offers scholarships and fellowships to citizens of other Commonwealth countries",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q5153851",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5153851"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10397,
+    "name": "Eisenhower Fellowships",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Organization Established 1953.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://efworld.org/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5349914"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10398,
+    "name": "Federation Fellowship",
+    "provider": "Australian Research Council",
+    "type": "Government",
+    "scope": "International",
+    "hostCountries": [
+      "Australia"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata. Established 2001.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q5440730",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5440730"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10399,
+    "name": "Frances Hodgkins Fellowship",
+    "provider": "University of Otago",
+    "type": "University",
+    "scope": "International",
+    "hostCountries": [
+      "New Zealand"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "New Zealand arts residency Established 1962.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q5478718",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5478718"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10400,
+    "name": "Harkness Fellowship",
+    "provider": "Commonwealth Fund",
+    "type": "Foundation",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Research fellowship awarded by the Commonwealth Fund",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q5658217",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5658217"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10401,
+    "name": "Harry Oppenheimer Fellowship Award",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "South Africa"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata. Established 2001.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q5671387",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5671387"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10402,
+    "name": "Herbert Scoville Jr. Peace Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Nonprofit organization in United States of America Established 1987.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://scoville.org/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5735546"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10403,
+    "name": "Jacob K. Javits Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Defunct academic support programme",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q6118826",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6118826"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10404,
+    "name": "Jeannette K. Watson Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Undergraduate three-year internship grant Established 1999.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q6172286",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6172286"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10405,
+    "name": "John S. Knight Fellowships for Professional Journalists",
+    "provider": "Knight Foundation",
+    "type": "Foundation",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Fellowship for journalism at Stanford University Established 1966.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://jsk.stanford.edu",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6256309"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10406,
+    "name": "José Rizal's Global Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Philippines"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Ideas of the Philippine national hero",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q6293870",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6293870"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10407,
+    "name": "Knight-Wallace Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Journalism organization Established 1973.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://www.mjfellows.org",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6422182"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10408,
+    "name": "Knight Science Journalism Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Journalism fellowship program at MIT",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q6422280",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6422280"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10409,
+    "name": "Lady Davis Fellowship Award",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Research grant awarded",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q6470064",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6470064"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10410,
+    "name": "Mozart Fellowship",
+    "provider": "University of Otago",
+    "type": "University",
+    "scope": "International",
+    "hostCountries": [
+      "New Zealand"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Musical residency in New Zealand university",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q6927894",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6927894"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10411,
+    "name": "National Space Grant College and Fellowship Program",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "American institions of space research Established 1988.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q6978618",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6978618"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10412,
+    "name": "National Teaching Fellowship",
+    "provider": "Advance HE",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United Kingdom"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "British award for excellence in teaching in higher education",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q6978850",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6978850"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10413,
+    "name": "Katherine Mansfield Menton Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "New Zealand literary award Established 1970.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q7015588",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7015588"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10414,
+    "name": "Newton International Fellowship",
+    "provider": "Royal Society of London",
+    "type": "Foundation",
+    "scope": "International",
+    "hostCountries": [
+      "United Kingdom"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Postdoctoral research fellowship in the UK for a non-UK scientist",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://royalsociety.org/grants-schemes-awards/grants/newton-international/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7020266"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10415,
+    "name": "Pew Fellowship in the Arts",
+    "provider": "Pew Center for Arts & Heritage",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata. Established 1991.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q7179538",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7179538"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10416,
+    "name": "Presidential Innovation Fellows",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "US fellowship program Established 2012.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://presidentialinnovationfellows.gov/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7241444"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10417,
+    "name": "Robert Bosch Foundation Fellowship Program",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Program to promote German-US ties Established 1984.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q7342225",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7342225"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10418,
+    "name": "Royal Society Wolfson Fellowship",
+    "provider": "Royal Society of London",
+    "type": "Foundation",
+    "scope": "International",
+    "hostCountries": [
+      "United Kingdom"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Award and fellowship",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://royalsociety.org/grants-schemes-awards/grants/royal-society-wolfson-fellowship/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7374839"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10419,
+    "name": "Sloan Fellowship",
+    "provider": "Alfred P. Sloan Foundation",
+    "type": "Foundation",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Award Established 1955.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://www.sloan.org/sloan-research-fellowships/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7541057"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10420,
+    "name": "Stegner Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Creative writing program at Stanford University",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://creativewriting.stanford.edu/about-the-fellowship",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7606694"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10421,
+    "name": "Summer Undergraduate Research Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Summer immersion experience",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q7637468",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7637468"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10422,
+    "name": "Sàr Ghaidheal Fellowships",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Annual award",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q7665197",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7665197"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10423,
+    "name": "The Albert Schweitzer Fellowship",
+    "provider": "Helene Bresslau",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Non-profit organization in the USA Established 1940.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://www.schweitzerfellowship.org/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7713009"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10424,
+    "name": "Thiel Fellowship",
+    "provider": "Peter Thiel",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship founded by Peter Thiel Established 2010.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://www.thielfellowship.org",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7783986"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10425,
+    "name": "Thomas A. Scott Fellowship in Hygiene",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q7786907",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7786907"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10427,
+    "name": "Thomas R. Pickering Foreign Affairs Fellowship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "American graduate school fellowship program Established 1992.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q7793372",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7793372"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10428,
+    "name": "Turner Tomorrow Fellowship Award",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "American literary prize",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q7855965",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7855965"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10429,
+    "name": "William Hodges Fellowship",
+    "provider": "Southern Institute of Technology",
+    "type": "University",
+    "scope": "International",
+    "hostCountries": [
+      "New Zealand"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Artist in residence programme in Southland, New Zealand Established 1996.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q8012375",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8012375"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10430,
+    "name": "Witter Bynner Fellowship",
+    "provider": "United States Poet Laureate",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Poetry fellowship",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://www.loc.gov/poetry/prize-fellow/bynner.html",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8028578"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10431,
+    "name": "Bjornson scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q11961484",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q11961484"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10432,
+    "name": "European Programme for Intervention Epidemiology Training",
+    "provider": "European Centre for Disease Prevention and Control",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Clinical surveillance program",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q12877395",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q12877395"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10433,
+    "name": "Susan Miller Fellowship",
+    "provider": "Berkeley Center for New Media",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q15629591",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15629591"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10434,
+    "name": "Outreachy",
+    "provider": "Bloomberg L.P.",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Open source software internship program for marginalized people in IT industry Established 2006.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.outreachy.org/",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15894890"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10348,
@@ -21444,7 +21219,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10349,
@@ -21489,7 +21264,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10350,
@@ -21534,7 +21309,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10351,
@@ -21579,7 +21354,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10352,
@@ -21624,7 +21399,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10353,
@@ -21669,7 +21444,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10354,
@@ -21714,7 +21489,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10355,
@@ -21759,7 +21534,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10356,
@@ -21804,7 +21579,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10357,
@@ -21849,7 +21624,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10358,
@@ -21894,7 +21669,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10359,
@@ -21939,7 +21714,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10360,
@@ -21984,7 +21759,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10361,
@@ -22029,7 +21804,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10362,
@@ -22074,7 +21849,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10363,
@@ -22119,7 +21894,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10364,
@@ -22164,7 +21939,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10365,
@@ -22209,7 +21984,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10366,
@@ -22254,7 +22029,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10367,
@@ -22299,7 +22074,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10368,
@@ -22344,7 +22119,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10369,
@@ -22389,7 +22164,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10370,
@@ -22434,7 +22209,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10475,
@@ -22479,7 +22254,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10371,
@@ -22524,7 +22299,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10372,
@@ -22569,7 +22344,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10373,
@@ -22614,7 +22389,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10374,
@@ -22659,7 +22434,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10375,
@@ -22704,7 +22479,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10376,
@@ -22749,7 +22524,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10377,
@@ -22794,7 +22569,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10378,
@@ -22839,7 +22614,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10379,
@@ -22884,7 +22659,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10380,
@@ -22929,7 +22704,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10505,
@@ -22974,7 +22749,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10506,
@@ -23019,7 +22794,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10476,
@@ -23064,7 +22839,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10477,
@@ -23109,7 +22884,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10478,
@@ -23154,7 +22929,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10479,
@@ -23199,7 +22974,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10480,
@@ -23244,7 +23019,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10481,
@@ -23289,7 +23064,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10482,
@@ -23334,7 +23109,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10483,
@@ -23379,7 +23154,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10484,
@@ -23424,7 +23199,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10485,
@@ -23469,7 +23244,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10486,
@@ -23514,7 +23289,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10487,
@@ -23559,7 +23334,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10488,
@@ -23604,7 +23379,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10489,
@@ -23649,7 +23424,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10490,
@@ -23694,7 +23469,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10491,
@@ -23739,7 +23514,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10492,
@@ -23784,7 +23559,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10493,
@@ -23829,7 +23604,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10494,
@@ -23874,7 +23649,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10495,
@@ -23919,7 +23694,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10496,
@@ -23964,7 +23739,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10497,
@@ -24009,7 +23784,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10498,
@@ -24054,7 +23829,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10499,
@@ -24099,7 +23874,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10500,
@@ -24144,7 +23919,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10501,
@@ -24189,7 +23964,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10461,
@@ -24234,7 +24009,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10462,
@@ -24279,7 +24054,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10463,
@@ -24324,7 +24099,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10464,
@@ -24369,7 +24144,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10465,
@@ -24414,7 +24189,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10466,
@@ -24459,7 +24234,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10502,
@@ -24504,7 +24279,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10467,
@@ -24549,7 +24324,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10468,
@@ -24594,7 +24369,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10507,
@@ -24639,7 +24414,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10510,
@@ -24684,7 +24459,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10511,
@@ -24729,7 +24504,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10512,
@@ -24774,7 +24549,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10513,
@@ -24819,7 +24594,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10514,
@@ -24864,7 +24639,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10515,
@@ -24909,7 +24684,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10516,
@@ -24954,7 +24729,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10518,
@@ -24999,7 +24774,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10519,
@@ -25044,7 +24819,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10523,
@@ -25089,7 +24864,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10524,
@@ -25134,7 +24909,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10525,
@@ -25179,7 +24954,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10526,
@@ -25224,7 +24999,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10527,
@@ -25269,7 +25044,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10530,
@@ -25314,7 +25089,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10531,
@@ -25359,7 +25134,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10540,
@@ -25404,7 +25179,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10542,
@@ -25449,7 +25224,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10438,
@@ -25494,7 +25269,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10453,
@@ -25539,7 +25314,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10454,
@@ -25584,7 +25359,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10455,
@@ -25629,7 +25404,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10456,
@@ -25674,7 +25449,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10439,
@@ -25719,7 +25494,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10440,
@@ -25764,7 +25539,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10441,
@@ -25809,7 +25584,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10535,
@@ -25854,7 +25629,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10442,
@@ -25899,7 +25674,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10443,
@@ -25944,7 +25719,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10444,
@@ -25989,7 +25764,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10445,
@@ -26034,7 +25809,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10529,
@@ -26079,7 +25854,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10448,
@@ -26124,7 +25899,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10522,
@@ -26169,7 +25944,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10521,
@@ -26214,7 +25989,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10038,
@@ -26259,7 +26034,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10039,
@@ -26304,7 +26079,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10536,
@@ -26349,16 +26124,16 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
-    "id": 10123,
-    "name": "Chinese Government Scholarship",
-    "provider": "Not specified",
+    "id": 10082,
+    "name": "Novos Valores",
+    "provider": "Diputación Provincial de Pontevedra",
     "type": "Other",
     "scope": "International",
     "hostCountries": [
-      "China"
+      "Spain"
     ],
     "currency": "INR",
     "amountOriginal": null,
@@ -26385,16 +26160,241 @@ const SCHOLARSHIPS = [
     "specialEligibility": "",
     "requires": null,
     "gender": "All",
-    "description": "Scholarship",
+    "description": "Galician artistic contest Established 1982.",
     "documents": [],
     "process": "See the official page for how to apply.",
-    "officialUrl": "https://www.wikidata.org/wiki/Q112085410",
+    "officialUrl": "https://www.depo.gal/novos-valores",
     "sources": [
-      "https://www.wikidata.org/wiki/Q112085410"
+      "https://www.wikidata.org/wiki/Q49135316"
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10083,
+    "name": "Sixten Gemzéus stora musikstipendium",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Sweden"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Swedish music scholarship Established 2017.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q53542391",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q53542391"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10084,
+    "name": "Lendület (Momentum) Research Programme",
+    "provider": "Hungarian Academy of Sciences",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Hungary"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Support programme for young scientists by the Hungarian Academy of Sciences Established 2009.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://mta.hu/lendulet",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q55216395"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10085,
+    "name": "Harold McPheeters Scholarship",
+    "provider": "National Organization for Human Services",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "United States"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship listed on Wikidata.",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "http://www.nationalhumanservices.org/index.php?option=com_content&view=article&id=52",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q55379474"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10086,
+    "name": "Stadtschreiberstipendium",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship, part of Ingeborg Bachmann Prize",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q55429862",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q55429862"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
+  },
+  {
+    "id": 10087,
+    "name": "Statira Biggs Scholarship",
+    "provider": "Not specified",
+    "type": "Other",
+    "scope": "International",
+    "hostCountries": [
+      "Not specified"
+    ],
+    "currency": "INR",
+    "amountOriginal": null,
+    "amount": null,
+    "amountNote": "Not provided by this data source - see the official page",
+    "amountPeriod": "Annual",
+    "awards": null,
+    "deadline": null,
+    "deadlineNote": "Not provided by this data source",
+    "educationLevel": [],
+    "fields": [
+      "All Fields"
+    ],
+    "states": [
+      "All India"
+    ],
+    "nationalities": [
+      "Any country"
+    ],
+    "maxIncome": null,
+    "minimumPercentage": null,
+    "category": "Other",
+    "socialCategories": [],
+    "specialEligibility": "",
+    "requires": null,
+    "gender": "All",
+    "description": "Scholarship at the University of Washington for students from China, Japan, or Korea",
+    "documents": [],
+    "process": "See the official page for how to apply.",
+    "officialUrl": "https://www.wikidata.org/wiki/Q56271766",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q56271766"
+    ],
+    "lastVerified": null,
+    "dataSource": "wikidata",
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10459,
@@ -26439,7 +26439,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10460,
@@ -26484,7 +26484,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10185,
@@ -26529,7 +26529,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10186,
@@ -26574,7 +26574,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10187,
@@ -26619,7 +26619,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10470,
@@ -26664,7 +26664,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10471,
@@ -26709,7 +26709,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10472,
@@ -26754,7 +26754,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10469,
@@ -26799,7 +26799,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10457,
@@ -26844,7 +26844,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10458,
@@ -26889,7 +26889,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10177,
@@ -26934,7 +26934,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10178,
@@ -26979,7 +26979,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10180,
@@ -27024,7 +27024,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10181,
@@ -27069,7 +27069,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10182,
@@ -27114,7 +27114,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10183,
@@ -27159,7 +27159,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10312,
@@ -27204,7 +27204,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10313,
@@ -27249,7 +27249,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10310,
@@ -27294,7 +27294,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   },
   {
     "id": 10311,
@@ -27339,7 +27339,7 @@ const SCHOLARSHIPS = [
     ],
     "lastVerified": null,
     "dataSource": "wikidata",
-    "fetchedAt": "2026-12-21T09:25:23Z"
+    "fetchedAt": "2026-12-23T08:58:31Z"
   }
 ];
 
@@ -27350,7 +27350,7 @@ const CURRENCY_SYMBOLS = {"INR": "₹", "USD": "$", "GBP": "£", "EUR": "€", "
 const DATA_LAST_VERIFIED = "2026-10-18";
 
 /* When the APIs were last synced (null = never) */
-const DATA_LAST_SYNCED = "2026-12-21T09:25:23Z";
+const DATA_LAST_SYNCED = "2026-12-23T08:58:31Z";
 
 /* All Indian states & union territories (for profile forms) */
 const INDIAN_STATES = ["Andaman and Nicobar Islands", "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chandigarh", "Chhattisgarh", "Dadra and Nagar Haveli and Daman and Diu", "Delhi", "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jammu and Kashmir", "Jharkhand", "Karnataka", "Kerala", "Ladakh", "Lakshadweep", "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya", "Mizoram", "Nagaland", "Odisha", "Puducherry", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "Uttar Pradesh", "Uttarakhand", "West Bengal"];
